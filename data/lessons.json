@@ -1,0 +1,1807 @@
+{
+  "lessons": {
+    "billing": {
+      "title": "Billing & Pricing Issues",
+      "content": "<h2>Billing & Pricing Issues - Complete Agent Guide</h2><h3>ROOT CAUSE ANALYSIS</h3><p>Why This Happens: System Issues, Sales Tactics, Process Gaps, Poor Communication, Loyalty Penalty, Agent Errors</p><h3>CUSTOMER PSYCHOLOGY</h3><p>What They're Feeling: Betrayed, Trapped, Angry, Helpless, Disrespected</p><h3>STEP-BY-STEP HANDLING</h3><p>1. Opening: Let them vent, show concern<br>2. Investigation: Narrate what you see<br>3. Explanation: Be honest and clear<br>4. Solution: Fix immediately<br>5. Prevention & Close: Confirm changes</p><h3>MAGIC PHRASES</h3><p>✓ You're absolutely right<br>✓ That should never have happened<br>✓ I'm going to fix this right now</p><h3>NEVER SAY</h3><p>✗ Calm down<br>✗ It's policy<br>✗ There's nothing I can do</p>",
+      "flashcards": [
+        {
+          "question": "What is the root cause of billing issues?",
+          "answer": "System issues, sales tactics, process gaps, poor communication, loyalty penalty, agent errors",
+          "explanation": "These lead to unexpected charges and customer frustration.",
+          "hack": "Remember 'SSPP LA' - System Sales Process Poor Loyalty Agent"
+        },
+        {
+          "question": "What are customers feeling in billing issues?",
+          "answer": "Betrayed, trapped, angry, helpless, disrespected",
+          "explanation": "They feel Sky is unfair with money matters.",
+          "hack": "BTAHD - Betrayed Trapped Angry Helpless Disrespected"
+        },
+        {
+          "question": "First stage in handling billing?",
+          "answer": "Opening: Let them vent, show concern",
+          "explanation": "Acknowledge frustration immediately.",
+          "hack": "Vent and Validate"
+        },
+        {
+          "question": "What to do in investigation stage?",
+          "answer": "Narrate what you see, identify charges",
+          "explanation": "Be transparent about account details.",
+          "hack": "See and Say"
+        },
+        {
+          "question": "Memory shortcut for billing?",
+          "answer": "LISTEN → LOOK → LEARN → FIX → CONFIRM",
+          "explanation": "Step-by-step process.",
+          "hack": "3L F C"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "A customer calls furious about their bill jumping from £30 to £85. What's the FIRST thing you should do?",
+          "options": [
+            "Explain it's because their promotional period ended",
+            "Let them vent without interruption and show immediate concern",
+            "Check their account to find the exact reason",
+            "Offer them a discount to keep them happy"
+          ],
+          "correct": "b",
+          "explanation": "Always let the customer vent first and show concern before investigating. This validates their emotions and builds trust.",
+          "whyWrong": {
+            "a": "Jumping to explanations before listening comes across as defensive",
+            "c": "You should acknowledge their frustration first before investigating",
+            "d": "Never offer solutions before understanding the problem"
+          },
+          "tip": "The first 30 seconds set the tone - listen and validate before acting."
+        },
+        {
+          "question": "What is the 'loyalty penalty' that customers often complain about?",
+          "options": [
+            "A fee charged for staying with Sky too long",
+            "Existing customers paying more than new customers for same service",
+            "A discount removed after one year of service",
+            "Higher prices for customers who call support"
+          ],
+          "correct": "b",
+          "explanation": "Loyalty penalty refers to new customers getting better promotional rates while existing customers pay standard (higher) rates.",
+          "whyWrong": {
+            "a": "There's no such fee - it's about pricing structure",
+            "c": "It's broader than just discount removal",
+            "d": "Support calls don't affect pricing"
+          },
+          "tip": "Always check for retention offers to match or beat new customer rates."
+        },
+        {
+          "question": "Customer says: 'This is fraud! You're stealing from me!' What should you NEVER say?",
+          "options": [
+            "I can see why you feel that way - let me investigate",
+            "It's not fraud, it's just a billing error",
+            "You're absolutely right to be upset about unexpected charges",
+            "Let me pull up your account and see exactly what happened"
+          ],
+          "correct": "b",
+          "explanation": "Never argue with or correct a customer's emotional expression. Dismissing their feelings as 'just' anything will escalate the situation.",
+          "whyWrong": {
+            "a": "This validates their feeling while moving to action",
+            "c": "This acknowledges their right to be upset",
+            "d": "This shows immediate action and transparency"
+          },
+          "tip": "Never say 'it's just' - that minimizes their legitimate concern."
+        },
+        {
+          "question": "What is the correct memory shortcut for handling billing complaints?",
+          "options": [
+            "EXPLAIN → FIX → CONFIRM",
+            "LISTEN → LOOK → LEARN → FIX → CONFIRM",
+            "APOLOGIZE → INVESTIGATE → RESOLVE",
+            "CHECK → EXPLAIN → CREDIT"
+          ],
+          "correct": "b",
+          "explanation": "LISTEN (let them vent) → LOOK (pull up account) → LEARN (understand what happened) → FIX (apply solution) → CONFIRM (verify customer is satisfied).",
+          "whyWrong": {
+            "a": "Missing the crucial listening and investigation steps",
+            "c": "Good steps but not the official mnemonic taught",
+            "d": "Too simplified and misses validation"
+          },
+          "tip": "The 5 L's and F-C flow keeps you on track during emotional calls."
+        },
+        {
+          "question": "A customer was charged twice for Netflix (once through Sky package, once standalone). After identifying this, what's your BEST response?",
+          "options": [
+            "I'll have to transfer you to billing department to fix this",
+            "You're absolutely right - I can see the duplicate charge. I'm removing it right now and crediting £X back to your account",
+            "This happens sometimes when customers add services. Let me see what I can do",
+            "Can you provide proof you're being charged twice?"
+          ],
+          "correct": "b",
+          "explanation": "Take immediate ownership, acknowledge the error clearly, and fix it immediately while on the call. Specificity builds trust.",
+          "whyWrong": {
+            "a": "Never transfer a customer you can help yourself - it frustrates them further",
+            "c": "Don't minimize ('happens sometimes') or sound uncertain ('see what I can do')",
+            "d": "Never make the customer prove Sky's error - you can see it in the system"
+          },
+          "tip": "Fix errors immediately without making customers jump through hoops."
+        },
+        {
+          "question": "What should you do during the 'Investigation' stage of billing handling?",
+          "options": [
+            "Go silent while you search the system",
+            "Narrate what you're seeing: 'I can see your bill went from £X to £Y on [date]'",
+            "Ask the customer to explain again what happened",
+            "Put them on hold while you check"
+          ],
+          "correct": "b",
+          "explanation": "Always narrate what you're doing and seeing. This keeps the customer engaged and shows transparency.",
+          "whyWrong": {
+            "a": "Going silent creates anxiety and makes customers feel ignored",
+            "c": "You've already heard their complaint - now investigate",
+            "d": "Avoid holds whenever possible - work while talking"
+          },
+          "tip": "Think like a TV sports commentator - narrate your actions to keep customer engaged."
+        },
+        {
+          "question": "When should you offer compensation for a billing issue?",
+          "options": [
+            "Only when the customer demands it",
+            "Always, for any billing question",
+            "When Sky made an error, without the customer asking",
+            "Never, only managers can authorize credits"
+          ],
+          "correct": "c",
+          "explanation": "Proactively offer fair compensation when Sky made an error. This shows accountability and often delights customers who expected to fight for it.",
+          "whyWrong": {
+            "a": "Proactive compensation builds goodwill - don't wait for demands",
+            "b": "Only compensate for actual errors, not legitimate charges",
+            "d": "Agents have authority for standard credits on clear errors"
+          },
+          "tip": "Fair compensation for Sky's mistakes turns angry customers into advocates."
+        },
+        {
+          "question": "Customer has called 5 times about the same billing issue. What's the BEST opening response?",
+          "options": [
+            "I'm sorry, I don't see notes about previous calls",
+            "Let me transfer you to someone who can help better",
+            "That's completely unacceptable - you shouldn't have to call even twice. I'm going to resolve this right now",
+            "Can you explain the issue again from the beginning?"
+          ],
+          "correct": "c",
+          "explanation": "Acknowledge the failure emphatically, take ownership, and commit to resolution immediately. This is what frustrated repeat callers need to hear.",
+          "whyWrong": {
+            "a": "Even if true, this sounds like you're doubting them",
+            "b": "This makes them the 6th call - show confidence you'll fix it",
+            "d": "Making them repeat everything again adds to their frustration"
+          },
+          "tip": "Repeat callers need extra empathy and a confident, definitive resolution."
+        },
+        {
+          "question": "Which phrase should you AVOID when handling billing complaints?",
+          "options": [
+            "I'm going to fix this right now",
+            "It's just company policy, there's nothing I can do",
+            "You're absolutely right to question this",
+            "Let me make this right for you"
+          ],
+          "correct": "b",
+          "explanation": "Never hide behind 'policy' or say 'nothing I can do'. This abdicates responsibility and infuriates customers. Find what you CAN do.",
+          "whyWrong": {
+            "a": "Shows immediate action and ownership",
+            "c": "Validates their concern and empowers them",
+            "d": "Takes responsibility and shows commitment"
+          },
+          "tip": "Replace 'I can't' with 'What I can do is...' to stay solution-focused."
+        },
+        {
+          "question": "What's the main reason customers feel 'betrayed' in billing disputes?",
+          "options": [
+            "They don't understand how billing works",
+            "They trusted Sky and feel lied to about pricing",
+            "They're trying to get free service",
+            "They forgot what they signed up for"
+          ],
+          "correct": "b",
+          "explanation": "Betrayal comes from broken trust - customers believed they understood their pricing, then got surprised. This emotional response needs validation, not correction.",
+          "whyWrong": {
+            "a": "Blaming customer understanding is defensive and unhelpful",
+            "c": "Most customers are genuine - don't assume bad faith",
+            "d": "Often Sky's communication was unclear, not customer memory"
+          },
+          "tip": "Treat betrayal as an emotional wound that needs acknowledgment before healing."
+        }
+      ],
+      "simulation": {
+        "steps": [
+          {
+            "id": 0,
+            "customer": "Hello, there's an unexpected charge on my bill!",
+            "options": [
+              {
+                "text": "I can absolutely see why you're upset. Let me investigate.",
+                "correct": true,
+                "points": 10,
+                "feedback": "Good: Showing concern and taking ownership.",
+                "next": 1
+              },
+              {
+                "text": "That's standard policy.",
+                "correct": false,
+                "points": 0,
+                "feedback": "Avoid excuses; acknowledge the issue.",
+                "next": 1
+              },
+              {
+                "text": "Let me transfer you.",
+                "correct": false,
+                "points": 5,
+                "feedback": "Try to handle it yourself first.",
+                "next": 1
+              }
+            ]
+          },
+          {
+            "id": 1,
+            "customer": "Why did my bill increase from £30 to £45?",
+            "options": [
+              {
+                "text": "Your promo ended; I apologize for lack of notice. Let me adjust.",
+                "correct": true,
+                "points": 10,
+                "feedback": "Excellent: Explain, apologize, fix.",
+                "next": 2
+              },
+              {
+                "text": "You should have read the terms.",
+                "correct": false,
+                "points": 0,
+                "feedback": "Never blame the customer.",
+                "next": 2
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "customer": "Thank you for fixing it."
+          }
+        ]
+      }
+    },
+    "contract": {
+      "title": "Contract & Cancellation Issues",
+      "content": "<h2>Contract & Cancellation Issues - Complete Agent Guide</h2><h3>ROOT CAUSE ANALYSIS</h3><p>Why This Happens: Sales Pressure, Confusing Process, System Design</p><h3>CUSTOMER PSYCHOLOGY</h3><p>What They're Feeling: Trapped, Manipulated, Angry, Powerless, Violated</p><h3>HANDLING PROCESS</h3><p>ASK → CHECK → OFFER → PROCESS → CONFIRM</p><h3>KEY PRINCIPLES</h3><p>✓ One retention offer maximum<br>✓ Accept 'no' gracefully<br>✓ Process immediately<br>✓ Be transparent about fees</p>",
+      "flashcards": [
+        {
+          "question": "Why contract issues happen?",
+          "answer": "Sales pressure, confusing process, system design",
+          "explanation": "Designed to make cancellation hard.",
+          "hack": "SCS - Sales Confusing System"
+        },
+        {
+          "question": "Customer psychology in contracts?",
+          "answer": "Trapped, manipulated, angry, powerless, violated",
+          "explanation": "Feel lack of autonomy.",
+          "hack": "TMAPV"
+        },
+        {
+          "question": "First stage in handling?",
+          "answer": "Opening: Intent recognition",
+          "explanation": "Ask directly what they want.",
+          "hack": "Ask and Acknowledge"
+        },
+        {
+          "question": "Memory shortcut?",
+          "answer": "ASK → CHECK → OFFER → PROCESS → CONFIRM",
+          "explanation": "Handling flow.",
+          "hack": "ACOPC"
+        },
+        {
+          "question": "What to avoid in retention?",
+          "answer": "Hard sell, multiple offers, guilt trips",
+          "explanation": "Be graceful.",
+          "hack": "One Offer Only"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "A customer says 'I want to cancel.' What's the FIRST thing you should ask?",
+          "options": [
+            "Why do you want to cancel?",
+            "Are you sure about this decision?",
+            "Which services would you like to cancel - all or specific packages?",
+            "Let me tell you about our current offers first"
+          ],
+          "correct": "c",
+          "explanation": "Clarify scope immediately. You need to know if they want to cancel everything or just certain services before you can help them properly.",
+          "whyWrong": {
+            "a": "Understanding 'why' comes after clarifying 'what' they want to cancel",
+            "b": "This sounds like you're questioning their judgment - avoid",
+            "d": "Never launch into retention before understanding their intent"
+          },
+          "tip": "ASK (clarify what), CHECK (account status), OFFER (one attempt), PROCESS, CONFIRM."
+        },
+        {
+          "question": "Customer is in contract with 8 months remaining. They want to cancel everything. What MUST you tell them?",
+          "options": [
+            "You can't cancel until the contract ends",
+            "The early termination fee would be £X, bringing your final bill to £Y",
+            "Just wait 8 more months and then cancel",
+            "Let me see if I can waive the fee for you"
+          ],
+          "correct": "b",
+          "explanation": "You MUST be transparent about early termination fees upfront. State the amount clearly and explain the total cost.",
+          "whyWrong": {
+            "a": "They can cancel, but there's a fee - don't trap them",
+            "c": "This dismisses their decision - not your call",
+            "d": "Don't promise fee waivers unless authorized and appropriate"
+          },
+          "tip": "Transparency about fees builds trust even when delivering bad news."
+        },
+        {
+          "question": "How many retention offers should you make to a customer requesting cancellation?",
+          "options": [
+            "As many as it takes to keep them",
+            "Three different options to show variety",
+            "One genuine offer maximum",
+            "None - if they want to cancel, process it immediately"
+          ],
+          "correct": "c",
+          "explanation": "ONE offer maximum. Multiple offers look desperate and manipulative. Make one good offer, then respect their decision.",
+          "whyWrong": {
+            "a": "Pushy sales tactics damage trust and brand reputation",
+            "b": "Multiple offers = desperation = loss of respect",
+            "d": "You should try one genuine retention if appropriate"
+          },
+          "tip": "One offer shows professionalism. Multiple offers show desperation."
+        },
+        {
+          "question": "Customer says they want to cancel because 'it's too expensive.' What's the BEST response?",
+          "options": [
+            "It's only £X per month, that's really reasonable",
+            "I understand budget matters. I can offer you [specific package] at £X, which is £Y less. Would that work?",
+            "Everyone thinks we're expensive at first",
+            "You get what you pay for with premium service"
+          ],
+          "correct": "b",
+          "explanation": "Acknowledge their concern, offer ONE specific solution with clear pricing, and give them agency to decide. No pressure, just a clear option.",
+          "whyWrong": {
+            "a": "Minimizing their concern ('only') and telling them what's reasonable is condescending",
+            "c": "Dismissive and doesn't address their specific situation",
+            "d": "Defensive and doesn't offer a solution"
+          },
+          "tip": "Budget concerns need specific numbers and genuine respect for their financial situation."
+        },
+        {
+          "question": "What does the memory shortcut 'ACOPC' stand for in cancellation handling?",
+          "options": [
+            "Always Call Out Poor Customers",
+            "ASK → CHECK → OFFER → PROCESS → CONFIRM",
+            "Acknowledge Concern, Offer Promotions Carefully",
+            "Avoid Cancellations, Offer Promotions, Close"
+          ],
+          "correct": "b",
+          "explanation": "ASK (what they want), CHECK (contract status), OFFER (one retention), PROCESS (if still want to cancel), CONFIRM (all details).",
+          "whyWrong": {
+            "a": "Never characterize customers as 'poor' - unethical",
+            "c": "Missing the systematic approach needed",
+            "d": "Too focused on avoidance rather than professional handling"
+          },
+          "tip": "ACOPC is your roadmap for every cancellation call."
+        },
+        {
+          "question": "Customer has called 3 times trying to cancel but keeps getting 'saved' by agents. They're now furious. What should you do?",
+          "options": [
+            "Try one more retention offer since previous agents tried",
+            "Apologize emphatically and process the cancellation immediately with written confirmation",
+            "Explain that agents were just doing their job",
+            "Transfer to cancellations department"
+          ],
+          "correct": "b",
+          "explanation": "This is a failure pattern. Acknowledge it strongly, process immediately, and provide written proof. No more retention attempts.",
+          "whyWrong": {
+            "a": "They've clearly stated their intent multiple times - respect it",
+            "c": "Defensive and doesn't address their frustration",
+            "d": "They've been transferred enough - YOU handle it"
+          },
+          "tip": "Repeated cancellation attempts show clear intent - stop trying to save it."
+        },
+        {
+          "question": "What should you do after processing a cancellation?",
+          "options": [
+            "Try one last offer since they're not cancelled yet",
+            "Explain timeline, equipment return, final bill, provide reference number, send confirmation",
+            "Say goodbye and end the call quickly",
+            "Ask if they're absolutely sure one more time"
+          ],
+          "correct": "b",
+          "explanation": "After processing, thoroughly confirm all details: service end date, final charges, equipment requirements, and provide both reference number and written confirmation.",
+          "whyWrong": {
+            "a": "Decision is made - additional offers are harassment",
+            "c": "Professional closure requires clear communication of next steps",
+            "d": "Don't keep questioning their decision after processing"
+          },
+          "tip": "Clear CONFIRM stage prevents confusion and future disputes."
+        },
+        {
+          "question": "A customer says: 'I was re-contracted without my permission!' What's your immediate action?",
+          "options": [
+            "Check the call recording to verify",
+            "Explain that our agents would never do that",
+            "Remove the contract immediately and apologize",
+            "Tell them they must have agreed during a call"
+          ],
+          "correct": "c",
+          "explanation": "Unauthorized contracts are serious. Remove it immediately, apologize, and ask if they want to continue on monthly basis or cancel entirely.",
+          "whyWrong": {
+            "a": "Don't make them wait - take their word and fix it",
+            "b": "Defensive and dismissive of their experience",
+            "d": "Gaslighting - never do this even if you suspect misunderstanding"
+          },
+          "tip": "Treat unauthorized contract claims seriously and act immediately."
+        },
+        {
+          "question": "When is it acceptable to transfer a cancellation request to another department?",
+          "options": [
+            "Always - let specialists handle cancellations",
+            "When the customer is difficult",
+            "Almost never - you should process it yourself",
+            "When you want to give retention team a chance"
+          ],
+          "correct": "c",
+          "explanation": "Process cancellations yourself unless there's a technical limitation. Transferring frustrates customers who've already decided.",
+          "whyWrong": {
+            "a": "Transfers = run-around in customer's mind",
+            "b": "Never transfer to avoid difficult customers",
+            "d": "Don't disguise retention transfers as 'help'"
+          },
+          "tip": "Own the cancellation process from start to finish whenever possible."
+        },
+        {
+          "question": "What psychological need drives most customer frustration in contract disputes?",
+          "options": [
+            "They want free service",
+            "They feel loss of autonomy and control",
+            "They don't read terms and conditions",
+            "They're influenced by competitors"
+          ],
+          "correct": "b",
+          "explanation": "Customers feel TRAPPED when they can't easily control their service relationship. Autonomy is fundamental - respect it to reduce frustration.",
+          "whyWrong": {
+            "a": "Cynical assumption - most customers want fair treatment, not freebies",
+            "c": "Blaming customers doesn't address the emotional reality",
+            "d": "Competition exists but autonomy is the core psychological issue"
+          },
+          "tip": "Giving customers control over their choices reduces conflict dramatically."
+        }
+      ],
+      "simulation": {
+        "steps": [
+          {
+            "id": 0,
+            "customer": "I want to cancel my contract!",
+            "options": [
+              {
+                "text": "Okay, which services to cancel?",
+                "correct": true,
+                "points": 10,
+                "feedback": "Good: Clarify scope.",
+                "next": 1
+              },
+              {
+                "text": "Why do you want to cancel?",
+                "correct": true,
+                "points": 5,
+                "feedback": "Okay, but ask after clarifying services.",
+                "next": 1
+              },
+              {
+                "text": "You can't cancel.",
+                "correct": false,
+                "points": 0,
+                "feedback": "Always acknowledge right to cancel.",
+                "next": 1
+              }
+            ]
+          },
+          {
+            "id": 1,
+            "customer": "All services, and I'm in contract.",
+            "options": [
+              {
+                "text": "There will be a fee of £X. Let me check if we can resolve the issue.",
+                "correct": true,
+                "points": 10,
+                "feedback": "Transparent about fees, offer retention.",
+                "next": 2
+              },
+              {
+                "text": "Let me process cancellation.",
+                "correct": true,
+                "points": 5,
+                "feedback": "Good, but try one retention.",
+                "next": 3
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "customer": "No, just cancel.",
+            "options": [
+              {
+                "text": "Understood, processing now.",
+                "correct": true,
+                "points": 10,
+                "feedback": "Accept gracefully.",
+                "next": 3
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "customer": "Thank you."
+          }
+        ]
+      }
+    },
+    "broadband": {
+      "title": "Broadband Technical Issues",
+      "content": "<h2>Broadband Technical Issues - Complete Agent Guide</h2><h3>ROOT CAUSE ANALYSIS</h3><p>Infrastructure, Equipment, Network Issues, User Setup, Installation Failures</p><h3>CUSTOMER PSYCHOLOGY</h3><p>Frustrated, powerless, angry, anxious - internet impacts work and daily life</p><h3>TROUBLESHOOTING FLOW</h3><p>LIGHTS → TEST → FIX → BOOK → CONFIRM</p><h3>TECHNOLOGY TYPES</h3><p>ADSL (up to 17Mbps) | FTTC (up to 76Mbps) | FTTP (up to 1600Mbps)</p>",
+      "flashcards": [
+        {
+          "question": "Broadband types?",
+          "answer": "ADSL, FTTC, FTTP",
+          "explanation": "Different speeds and reliability.",
+          "hack": "Remember: ADSL=slow, FTTC=medium, FTTP=fast"
+        },
+        {
+          "question": "Router light meanings?",
+          "answer": "Green=connected, Orange=connecting, Red/Off=fault",
+          "explanation": "Quick visual diagnostic.",
+          "hack": "Traffic light: Green GO, Orange WAIT, Red STOP"
+        },
+        {
+          "question": "First troubleshooting step?",
+          "answer": "Check router lights and physical connections",
+          "explanation": "Start with basics before complex tests.",
+          "hack": "LIGHTS first, always"
+        },
+        {
+          "question": "Wi-Fi vs Wired speed test?",
+          "answer": "Test wired connection to isolate Wi-Fi vs line issues",
+          "explanation": "Wired is always faster and more stable.",
+          "hack": "Cable never lies"
+        },
+        {
+          "question": "When to book engineer?",
+          "answer": "Line fault detected, no sync, speeds below minimum guarantee",
+          "explanation": "After remote troubleshooting fails.",
+          "hack": "Remote first, engineer second"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Customer calls saying 'My internet is down!' What's the FIRST thing you should check?",
+          "options": [
+            "Their router lights",
+            "If there's an area outage",
+            "Their account payment status",
+            "When the problem started"
+          ],
+          "correct": "b",
+          "explanation": "Always check for known outages in their area FIRST. This saves time on troubleshooting if it's a network issue affecting multiple customers.",
+          "whyWrong": {
+            "a": "Router check comes after ruling out area-wide issues",
+            "c": "Payment status doesn't cause sudden outages",
+            "d": "Good question but prioritize outage check first"
+          },
+          "tip": "Outage map is your first stop - saves troubleshooting time."
+        },
+        {
+          "question": "What does a RED or OFF broadband light on the router indicate?",
+          "options": [
+            "Router needs restart",
+            "Wi-Fi is disabled",
+            "Line fault - no signal detected",
+            "Customer needs to pay their bill"
+          ],
+          "correct": "c",
+          "explanation": "Red or off broadband light means the router isn't detecting any signal from the line - indicates a line fault requiring engineer visit.",
+          "whyWrong": {
+            "a": "Restart might help but light indicates bigger issue",
+            "b": "Wi-Fi light shows Wi-Fi status, not broadband light",
+            "d": "Payment issues don't cause physical line faults"
+          },
+          "tip": "Green=good, Orange=trying, Red/Off=engineer needed."
+        },
+        {
+          "question": "Customer complains of slow speeds. What's the BEST diagnostic step to isolate the problem?",
+          "options": [
+            "Restart their router immediately",
+            "Ask them to test speed with ethernet cable directly to router",
+            "Check how many devices they have connected",
+            "Book an engineer visit"
+          ],
+          "correct": "b",
+          "explanation": "Wired test isolates whether it's a Wi-Fi issue (local) or line issue (external). If wired is fast, it's Wi-Fi. If wired is slow, it's the line.",
+          "whyWrong": {
+            "a": "Restart might help but doesn't diagnose the root cause",
+            "c": "Device count matters but test wired first to isolate",
+            "d": "Engineer unnecessary if it's a Wi-Fi optimization issue"
+          },
+          "tip": "Wired test is the great divider: Wi-Fi vs Line problem."
+        },
+        {
+          "question": "What's the difference between FTTC and FTTP broadband?",
+          "options": [
+            "FTTC is fiber to the cabinet, FTTP is fiber all the way to your premises",
+            "FTTC is faster than FTTP",
+            "FTTP requires special equipment that FTTC doesn't",
+            "They're the same thing, just different names"
+          ],
+          "correct": "a",
+          "explanation": "FTTC (Fiber To The Cabinet) uses fiber to street cabinet then copper to home (up to 76Mbps). FTTP (Fiber To The Premises) is full fiber to home (up to 1600Mbps) - faster and more reliable.",
+          "whyWrong": {
+            "b": "Opposite - FTTP is much faster",
+            "c": "Both need routers but infrastructure differs",
+            "d": "Different technologies with different speeds"
+          },
+          "tip": "FTTP is the premium option - full fiber, no copper bottleneck."
+        },
+        {
+          "question": "Customer says internet keeps dropping out randomly. What pattern should you investigate?",
+          "options": [
+            "Just book an engineer without questions",
+            "Ask: When does it drop? Does it reconnect automatically? All devices affected?",
+            "Tell them it's probably their devices",
+            "Assume it's router overheating"
+          ],
+          "correct": "b",
+          "explanation": "Pattern recognition is key: Same time daily = maintenance; Random = line fault; Specific devices = Wi-Fi issue; After heating up = ventilation problem.",
+          "whyWrong": {
+            "a": "Diagnose before dispatching expensive engineer visits",
+            "c": "Don't assume without testing",
+            "d": "Possible but investigate pattern first"
+          },
+          "tip": "Patterns reveal causes: timing, devices affected, frequency."
+        },
+        {
+          "question": "When should you NOT book an Openreach engineer?",
+          "options": [
+            "Customer has no internet connection",
+            "It's a Wi-Fi coverage issue (weak signal in some rooms)",
+            "Line test shows high attenuation and noise",
+            "Customer speeds are below minimum guarantee"
+          ],
+          "correct": "b",
+          "explanation": "Wi-Fi coverage is a home environment issue, not a line fault. Offer Sky Booster instead. Engineers fix external lines, not internal Wi-Fi.",
+          "whyWrong": {
+            "a": "No connection could be line fault - test and book if needed",
+            "c": "Line quality issues require engineer assessment",
+            "d": "Below minimum guarantee may need line repair"
+          },
+          "tip": "Wi-Fi problems = Booster solution. Line problems = Engineer solution."
+        },
+        {
+          "question": "What's the correct memory shortcut for broadband troubleshooting?",
+          "options": [
+            "RESTART → TEST → ESCALATE",
+            "LIGHTS → TEST → FIX → BOOK → CONFIRM",
+            "CHECK → REBOOT → TRANSFER",
+            "DIAGNOSE → REPAIR → CLOSE"
+          ],
+          "correct": "b",
+          "explanation": "LIGHTS (check router status) → TEST (run diagnostics) → FIX (try solutions) → BOOK (engineer if needed) → CONFIRM (resolution and appointments).",
+          "whyWrong": {
+            "a": "Missing the critical diagnostic steps",
+            "c": "Too simplistic and ends in transfer rather than resolution",
+            "d": "Generic but not the specific taught mnemonic"
+          },
+          "tip": "L-T-F-B-C guides you through systematic troubleshooting."
+        },
+        {
+          "question": "Customer says they need internet fixed TODAY because they work from home. What's the BEST response?",
+          "options": [
+            "Engineers are fully booked, nothing I can do",
+            "I understand the urgency. Let me check the earliest priority appointment. I'll also apply credit for downtime",
+            "You should have a backup internet plan",
+            "Just use mobile data"
+          ],
+          "correct": "b",
+          "explanation": "Acknowledge urgency, check for priority slots, offer compensation, show you're taking it seriously. Work-from-home situations often qualify for priority treatment.",
+          "whyWrong": {
+            "a": "Defeatist - always check before saying 'nothing I can do'",
+            "c": "Unhelpful and blames customer for not anticipating Sky's service failure",
+            "d": "Dismissive - mobile data isn't equivalent to broadband"
+          },
+          "tip": "Work-from-home = priority case. Check escalation options."
+        },
+        {
+          "question": "What should you do if an engineer missed their appointment?",
+          "options": [
+            "Apologize and book the next available slot",
+            "Explain that engineers are very busy",
+            "Apologize emphatically, book priority appointment, flag account, compensate, provide direct escalation number",
+            "Tell them to call back if it happens again"
+          ],
+          "correct": "c",
+          "explanation": "Engineer no-shows are serious failures. Comprehensive response: strong apology, priority rebooking, flag account, compensation for inconvenience, escalation path.",
+          "whyWrong": {
+            "a": "Not enough - need compensation and priority treatment",
+            "b": "Making excuses doesn't fix the problem or restore trust",
+            "d": "Completely inadequate - take ownership immediately"
+          },
+          "tip": "No-shows destroy trust. Over-deliver on recovery to rebuild it."
+        },
+        {
+          "question": "Customer has weak Wi-Fi in their home office. Speed test shows good wired connection. What should you recommend?",
+          "options": [
+            "Upgrade to faster broadband package",
+            "Sky Booster for whole-home Wi-Fi coverage",
+            "Move their desk closer to router",
+            "Book engineer to fix the line"
+          ],
+          "correct": "b",
+          "explanation": "Good wired speed = line is fine. Weak Wi-Fi = coverage issue. Sky Booster creates mesh network for strong signal everywhere. Perfect match to problem.",
+          "whyWrong": {
+            "a": "Speed isn't the issue - coverage is",
+            "c": "Not a realistic solution for work-from-home setup",
+            "d": "Engineer can't fix Wi-Fi coverage - that's environmental"
+          },
+          "tip": "Match problem to product: Line issues = engineer, Coverage issues = Booster."
+        }
+      ],
+      "simulation": {
+        "steps": [
+          {
+            "id": 0,
+            "customer": "My internet is down completely! I need it for work!",
+            "options": [
+              {
+                "text": "I understand this is urgent. Let me check for any outages in your area first.",
+                "correct": true,
+                "points": 10,
+                "feedback": "Excellent: Acknowledge urgency and check outages first.",
+                "next": 1
+              },
+              {
+                "text": "Have you tried restarting your router?",
+                "correct": true,
+                "points": 5,
+                "feedback": "Okay start, but check outages before troubleshooting.",
+                "next": 2
+              },
+              {
+                "text": "It's probably your equipment.",
+                "correct": false,
+                "points": 0,
+                "feedback": "Never assume or blame before investigating.",
+                "next": 1
+              }
+            ]
+          },
+          {
+            "id": 1,
+            "customer": "No outages? What's wrong then?",
+            "options": [
+              {
+                "text": "Let's check your router lights. What color is the broadband light?",
+                "correct": true,
+                "points": 10,
+                "feedback": "Good: Basic diagnostic check.",
+                "next": 2
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "customer": "It's red!",
+            "options": [
+              {
+                "text": "That indicates a line fault. Let me run a test and book an engineer. I'll also credit you for this downtime.",
+                "correct": true,
+                "points": 10,
+                "feedback": "Perfect: Diagnose, action plan, compensation.",
+                "next": 3
+              },
+              {
+                "text": "Try unplugging everything and waiting.",
+                "correct": false,
+                "points": 5,
+                "feedback": "Red light = line fault. Go straight to engineer booking.",
+                "next": 3
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "customer": "Thank you, when can the engineer come?"
+          }
+        ]
+      }
+    },
+    "angry": {
+      "title": "Handling Angry Customers",
+      "content": "<h2>Handling Angry & Difficult Customers</h2><h3>WHY THEY'RE ANGRY</h3><p>Repeated failures, Money issues, Disrespect, Powerlessness, Life impact</p><h3>WHAT ANGER COVERS</h3><p>Fear, Hurt, Exhaustion, Desperation</p><h3>HANDLING FLOW</h3><p>LISTEN → VALIDATE → PLAN → ACT → CONFIRM</p><h3>NEVER SAY</h3><p>✗ Calm down ✗ It's policy ✗ That's impossible</p><h3>MAGIC PHRASES</h3><p>✓ You're absolutely right ✓ That should never have happened ✓ Here's what I'm doing</p>",
+      "flashcards": [
+        {
+          "question": "Why are customers angry?",
+          "answer": "Repeated failures, money, disrespect, powerlessness, life impact",
+          "explanation": "Surface anger covers deeper emotions.",
+          "hack": "RMDPL - Remember the pain"
+        },
+        {
+          "question": "What does anger hide?",
+          "answer": "Fear, hurt, exhaustion, desperation",
+          "explanation": "Anger is protective emotion.",
+          "hack": "FHED - Feel their emotion"
+        },
+        {
+          "question": "First 60 seconds rule?",
+          "answer": "Let them vent without interruption",
+          "explanation": "They need to be heard first.",
+          "hack": "Silence = golden"
+        },
+        {
+          "question": "De-escalation flow?",
+          "answer": "LISTEN → VALIDATE → PLAN → ACT → CONFIRM",
+          "explanation": "Systematic approach to angry calls.",
+          "hack": "L-V-P-A-C"
+        },
+        {
+          "question": "Worst thing to say?",
+          "answer": "Calm down",
+          "explanation": "Enrages people further.",
+          "hack": "Never command emotions"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "A customer starts the call yelling: 'This is the FIFTH time I've called! Your company is absolutely useless!' What should you do FIRST?",
+          "options": [
+            "Defend Sky and explain that we're trying our best",
+            "Let them vent for 30-60 seconds without interrupting, then validate",
+            "Immediately ask for their account number to check notes",
+            "Tell them you can't help if they're going to be rude"
+          ],
+          "correct": "b",
+          "explanation": "First 60 seconds of venting is critical. Silent listening shows respect and allows emotional release before problem-solving begins.",
+          "whyWrong": {
+            "a": "Defending creates argument - you're representing what failed them",
+            "c": "Asking questions during explosion phase adds frustration",
+            "d": "Setting boundaries comes later only if personally abusive"
+          },
+          "tip": "First minute: your mouth closed, your ears open. Use verbal nods only."
+        },
+        {
+          "question": "What emotion is anger usually covering?",
+          "options": [
+            "Happiness that finally turned sour",
+            "Fear, hurt, exhaustion, or desperation",
+            "Manipulation to get free stuff",
+            "Personality disorder"
+          ],
+          "correct": "b",
+          "explanation": "Anger is a protective emotion. Underneath is fear ('what if this never works?'), hurt ('I trusted you'), exhaustion ('I can't keep fighting'), or desperation ('I need this').",
+          "whyWrong": {
+            "a": "Not a psychological reality of anger",
+            "c": "Cynical and false - most angry customers are genuine",
+            "d": "Don't diagnose mental health - focus on emotion management"
+          },
+          "tip": "Address the underlying fear/hurt, not just the surface anger."
+        },
+        {
+          "question": "Which phrase should you NEVER say to an angry customer?",
+          "options": [
+            "I hear you and I understand why you're upset",
+            "Calm down, sir, I'm trying to help",
+            "You're absolutely right, that should never have happened",
+            "I'm going to fix this right now"
+          ],
+          "correct": "b",
+          "explanation": "'Calm down' is the worst phrase. It invalidates their emotions and usually enrages them further. Never command someone's emotional state.",
+          "whyWrong": {
+            "a": "Validation and acknowledgment are excellent",
+            "c": "Taking ownership and acknowledging failure builds trust",
+            "d": "Immediate action and ownership are perfect responses"
+          },
+          "tip": "'Calm down' is like pouring gasoline on fire. Never use it."
+        },
+        {
+          "question": "What's the correct memory flow for de-escalating angry customers?",
+          "options": [
+            "EXPLAIN → FIX → APOLOGIZE",
+            "LISTEN → VALIDATE → PLAN → ACT → CONFIRM",
+            "TRANSFER → ESCALATE → RESOLVE",
+            "DEFEND → JUSTIFY → CLOSE"
+          ],
+          "correct": "b",
+          "explanation": "L-V-P-A-C: Listen (full vent), Validate (you're right to be upset), Plan (here's what I'll do), Act (do it now), Confirm (verify satisfaction).",
+          "whyWrong": {
+            "a": "Missing the critical listening and validation stages",
+            "c": "Transfer should be last resort, not first response",
+            "d": "Defending and justifying escalate conflict"
+          },
+          "tip": "Each stage builds trust: Listen earns right to Validate, which earns right to Plan, etc."
+        },
+        {
+          "question": "Customer says: 'I'll sue you! I'll report you! I'll go to the media!' What's the BEST response?",
+          "options": [
+            "That's your right, but let's see if we can fix the issue first",
+            "You can't sue us for this",
+            "I'm hanging up if you continue threatening me",
+            "Those threats won't help you get faster service"
+          ],
+          "correct": "a",
+          "explanation": "Don't engage with threats. Acknowledge their right without fear, then redirect to solving the actual problem. Most people calm down when you don't react defensively.",
+          "whyWrong": {
+            "b": "Legal advice isn't your job and sounds defensive",
+            "c": "Threats aren't personal attacks - they're frustration expression",
+            "d": "Dismissive and escalates conflict"
+          },
+          "tip": "Threats are often ventilation. Stay calm, acknowledge, refocus on solutions."
+        },
+        {
+          "question": "After a customer has vented, what should you do BEFORE offering solutions?",
+          "options": [
+            "Immediately start fixing to show action",
+            "Validate specifically: 'You're right about [specific failure]'",
+            "Ask them to calm down now",
+            "Transfer to your supervisor"
+          ],
+          "correct": "b",
+          "explanation": "After venting, validate SPECIFICALLY. Don't say generic 'I understand' - acknowledge the exact failures they mentioned. This proves you listened.",
+          "whyWrong": {
+            "a": "Jumping to solutions before validation = customer feels unheard",
+            "c": "Never command emotional state",
+            "d": "You can likely handle this - try first"
+          },
+          "tip": "Specific validation = 'I heard exactly what went wrong for you.'"
+        },
+        {
+          "question": "A customer is crying on the phone about internet being down for work. What's the BEST approach?",
+          "options": [
+            "Maintain professional distance and focus only on technical fix",
+            "Soften your tone, acknowledge the stress, be gentle but still effective",
+            "Ask them to call back when they've composed themselves",
+            "Transfer to supervisor because it's too emotional"
+          ],
+          "correct": "b",
+          "explanation": "Emotional customers need adjusted approach: softer tone, explicit acknowledgment of emotional impact, extra support - but still move toward resolution.",
+          "whyWrong": {
+            "a": "Cold efficiency without empathy increases distress",
+            "c": "Dismissive of their vulnerable state",
+            "d": "You can handle emotional calls - it's part of the job"
+          },
+          "tip": "Match their emotional state with appropriate empathy, then gently guide to solution."
+        },
+        {
+          "question": "What should you do AFTER successfully de-escalating and fixing an issue?",
+          "options": [
+            "Quickly end the call before they get angry again",
+            "Ask if they're satisfied, provide reference number, thank them for patience",
+            "Suggest they should have called sooner",
+            "Upsell them additional services"
+          ],
+          "correct": "b",
+          "explanation": "Professional closure: Confirm satisfaction, provide documentation (reference number), thank them for working through it. Leave positive final impression.",
+          "whyWrong": {
+            "a": "Rushing off seems like you're abandoning them",
+            "c": "Never blame or criticize after resolution",
+            "d": "Terrible timing - they just had a problem resolved"
+          },
+          "tip": "Strong closing reinforces the positive turn and leaves good final impression."
+        },
+        {
+          "question": "When should you set boundaries with an angry customer?",
+          "options": [
+            "As soon as they raise their voice",
+            "Never - customers have the right to be angry",
+            "Only when they're abusive TO YOU PERSONALLY (swearing AT you, threats of violence)",
+            "After 5 minutes of them talking"
+          ],
+          "correct": "c",
+          "explanation": "Allow frustration venting and anger about Sky. Set boundaries only when it crosses into personal abuse, threats of violence, or harassment directed at YOU.",
+          "whyWrong": {
+            "a": "Raised voice about their problem is normal frustration",
+            "b": "Personal abuse requires boundaries",
+            "d": "Time limit isn't the factor - type of behavior is"
+          },
+          "tip": "Anger ABOUT situation = okay. Abuse directed AT you = boundary time."
+        },
+        {
+          "question": "What's the most important self-care action after a difficult angry customer call?",
+          "options": [
+            "Immediately take another call to stay busy",
+            "Physical reset: shake off, breathe, positive self-talk, move on",
+            "Complain to coworkers about how rude they were",
+            "Skip your break to catch up on work"
+          ],
+          "correct": "b",
+          "explanation": "Physical and mental reset: Shake out tension, breathe deeply, remind yourself it wasn't personal, let it go. Don't ruminate or carry it forward.",
+          "whyWrong": {
+            "a": "Need a moment to reset, not immediate next call",
+            "c": "Ruminating and complaining keeps the negativity alive",
+            "d": "Breaks are critical after emotional calls"
+          },
+          "tip": "30-second reset ritual: physical movement + positive self-talk + release."
+        }
+      ],
+      "simulation": {
+        "steps": [
+          {
+            "id": 0,
+            "customer": "This is the third time my internet is down this week! Your company is terrible!",
+            "options": [
+              {
+                "text": "Calm down, sir.",
+                "correct": false,
+                "points": 0,
+                "feedback": "Never tell a customer to calm down; it escalates the situation.",
+                "next": 1
+              },
+              {
+                "text": "I can hear how upset you are, and I want to help. Can you tell me what's been happening?",
+                "correct": true,
+                "points": 10,
+                "feedback": "Good: Validating feelings and inviting them to vent.",
+                "next": 1
+              },
+              {
+                "text": "It's probably your router.",
+                "correct": false,
+                "points": 0,
+                "feedback": "Don't blame the customer without investigating.",
+                "next": 1
+              }
+            ]
+          },
+          {
+            "id": 1,
+            "customer": "I've called five times, and nothing is fixed! What are you going to do about it?",
+            "options": [
+              {
+                "text": "You're absolutely right - you should not have had to call five times. That's unacceptable. Let me look at your account right now.",
+                "correct": true,
+                "points": 10,
+                "feedback": "Excellent acknowledgment of failure.",
+                "next": 2
+              },
+              {
+                "text": "Our policy is to try basic troubleshooting first.",
+                "correct": false,
+                "points": 0,
+                "feedback": "Avoid policy excuses; take ownership.",
+                "next": 2
+              },
+              {
+                "text": "Let me transfer you to technical support.",
+                "correct": false,
+                "points": 5,
+                "feedback": "Better to handle if possible; avoid passing the buck.",
+                "next": 2
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "customer": "Fix it now or I'm canceling!",
+            "options": [
+              {
+                "text": "I understand. Here's what I'm going to do: 1. Run a line test. 2. If needed, book an engineer. 3. Apply credit for downtime.",
+                "correct": true,
+                "points": 10,
+                "feedback": "Good: Clear plan and action.",
+                "next": 3
+              },
+              {
+                "text": "You can't cancel without fees.",
+                "correct": false,
+                "points": 0,
+                "feedback": "Threatening; focus on resolution.",
+                "next": 3
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "customer": "Okay, that sounds better. Proceed."
+          }
+        ]
+      }
+    },
+    "upselling": {
+      "title": "Ethical Upselling & Cross-Selling",
+      "content": "<h2>Ethical Upselling Guide</h2><h3>GOLDEN RULE</h3><p>Solve first, sell second. Always.</p><h3>FORMULA</h3><p>NEED → SOLUTION → BENEFIT → PRICE → CHOICE</p><h3>WHEN TO SELL</h3><p>✓ After fixing main issue ✓ Customer mentions problem product solves ✓ Usage doesn't match package</p><h3>WHEN NOT TO SELL</h3><p>✗ During complaints ✗ Service broken ✗ Customer angry ✗ After cancellation request</p>",
+      "flashcards": [
+        {
+          "question": "Golden rule of selling?",
+          "answer": "Solve first, sell second",
+          "explanation": "Fix their problem before offering anything.",
+          "hack": "Fix then Sell"
+        },
+        {
+          "question": "Ethical selling formula?",
+          "answer": "NEED → SOLUTION → BENEFIT → PRICE → CHOICE",
+          "explanation": "Structured, transparent approach.",
+          "hack": "N-S-B-P-C"
+        },
+        {
+          "question": "When to sell?",
+          "answer": "After fix, when it solves their stated problem",
+          "explanation": "Must be relevant and helpful.",
+          "hack": "Relevant + Helpful"
+        },
+        {
+          "question": "When NOT to sell?",
+          "answer": "During complaints, when angry, when broken",
+          "explanation": "Timing is everything.",
+          "hack": "Fix first, always"
+        },
+        {
+          "question": "Discovery questions?",
+          "answer": "Ask about usage patterns and needs",
+          "explanation": "Understand before recommending.",
+          "hack": "Ask before Tell"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Customer complains their bill is too high. When should you attempt an upsell?",
+          "options": [
+            "Immediately - offer premium packages to increase value",
+            "Never during a billing complaint - focus on resolving their cost concern first",
+            "After they pay their bill",
+            "Transfer them to sales department"
+          ],
+          "correct": "b",
+          "explanation": "Golden rule: Solve first, sell second. A billing complaint means you address costs, not add to them. Upselling during complaints destroys trust.",
+          "whyWrong": {
+            "a": "Terrible timing - they're upset about costs already",
+            "c": "Payment status isn't the issue - their complaint is",
+            "d": "You should handle the complaint, not transfer"
+          },
+          "tip": "Fix the problem they called about BEFORE suggesting anything else."
+        },
+        {
+          "question": "What's the correct formula for ethical selling?",
+          "options": [
+            "PRICE → BENEFIT → CLOSE",
+            "NEED → SOLUTION → BENEFIT → PRICE → CHOICE",
+            "OFFER → PRESSURE → DISCOUNT",
+            "FEATURES → PRICE → URGENT"
+          ],
+          "correct": "b",
+          "explanation": "N-S-B-P-C: Identify NEED first, match to SOLUTION, explain BENEFIT, state PRICE transparently, give them CHOICE. Never pressure.",
+          "whyWrong": {
+            "a": "Starts with price, not customer needs - backwards",
+            "c": "Pressure-based selling is unethical",
+            "d": "Feature-dumping without need analysis fails"
+          },
+          "tip": "Always start with customer's need, not your product."
+        },
+        {
+          "question": "Customer mentions: 'My Wi-Fi is weak in my home office.' What's the BEST response?",
+          "options": [
+            "You probably need to upgrade your broadband speed",
+            "Based on that, our Sky Booster creates a mesh network for whole-home coverage. Would that help your situation?",
+            "Everyone has Wi-Fi issues, it's normal",
+            "Have you tried moving your router?"
+          ],
+          "correct": "b",
+          "explanation": "Perfect: Identifies need (weak Wi-Fi), matches solution (Booster), explains benefit (whole-home coverage), asks if it fits. No pressure.",
+          "whyWrong": {
+            "a": "Speed isn't the issue - coverage is. Wrong diagnosis = wrong solution",
+            "c": "Dismissive and doesn't offer help",
+            "d": "Not realistic for home office setup"
+          },
+          "tip": "Match the specific problem to the specific product that solves it."
+        },
+        {
+          "question": "How many times should you attempt to upsell if the customer says 'no' the first time?",
+          "options": [
+            "Keep trying until they say yes",
+            "Three times to show variety",
+            "Zero - accept 'no' gracefully and move on",
+            "Once more with a different offer"
+          ],
+          "correct": "c",
+          "explanation": "One offer maximum. After one 'no', stop completely. Multiple attempts look desperate and damage trust.",
+          "whyWrong": {
+            "a": "Harassment, not sales",
+            "b": "Multiple offers = desperation",
+            "d": "Second attempt shows you didn't respect first 'no'"
+          },
+          "tip": "One offer shows professionalism. Multiple offers show pushiness."
+        },
+        {
+          "question": "What's a good discovery question for broadband customers?",
+          "options": [
+            "Do you want to buy more products?",
+            "How many people use the internet at home and what do you use it for?",
+            "What's your budget?",
+            "Have you considered upgrading?"
+          ],
+          "correct": "b",
+          "explanation": "Open-ended question reveals usage patterns and helps identify genuine needs. Understand their situation before recommending anything.",
+          "whyWrong": {
+            "a": "Pushy and doesn't gather useful information",
+            "c": "Too direct about money without understanding needs",
+            "d": "Suggests upgrade without knowing if they need it"
+          },
+          "tip": "Discovery questions should reveal needs, not push products."
+        },
+        {
+          "question": "Customer just had a major service failure resolved. Should you upsell?",
+          "options": [
+            "Yes - they're grateful now so perfect timing",
+            "No - they just experienced a failure, not the time to ask for more money",
+            "Only if it's a discount",
+            "Yes, but quickly before they hang up"
+          ],
+          "correct": "b",
+          "explanation": "Terrible timing. They just had trust broken by service failure. Focus on restoring relationship, not monetizing it.",
+          "whyWrong": {
+            "a": "Gratitude for fixing ≠ willingness to spend more",
+            "c": "Even discounts feel opportunistic after failures",
+            "d": "Rushing shows you care more about sale than them"
+          },
+          "tip": "After service failures, rebuild trust before attempting any sales."
+        },
+        {
+          "question": "What does 'diagnose before you prescribe' mean in selling?",
+          "options": [
+            "Check their medical history",
+            "Understand their needs before recommending solutions",
+            "Run system diagnostics on their equipment",
+            "Tell them what's wrong before they explain"
+          ],
+          "correct": "b",
+          "explanation": "Like a doctor: ask questions, understand the problem, THEN recommend treatment. Never prescribe without diagnosis.",
+          "whyWrong": {
+            "a": "Medical metaphor, not literal",
+            "c": "Not about technical diagnostics",
+            "d": "Listen first, don't assume"
+          },
+          "tip": "Ask questions about their situation before suggesting any product."
+        },
+        {
+          "question": "Customer asks about pricing for Sky Cinema. What's the BEST response?",
+          "options": [
+            "It's only £11/month - that's nothing!",
+            "Sky Cinema is £11 per month, bringing your total bill to £Y. Would you like to add it?",
+            "It's a great deal, everyone loves it!",
+            "Let me check if there's a promotion"
+          ],
+          "correct": "b",
+          "explanation": "Total transparency: exact cost, impact on total bill, clear yes/no choice. No minimizing ('only'), no hype, just facts.",
+          "whyWrong": {
+            "a": "Minimizing cost feels manipulative - let them decide if it's worth it",
+            "c": "Generic hype doesn't answer the pricing question",
+            "d": "They asked for price - answer directly first"
+          },
+          "tip": "State price clearly and show total bill impact - transparency builds trust."
+        },
+        {
+          "question": "What makes upselling 'ethical' vs. 'manipulative'?",
+          "options": [
+            "Getting permission from supervisor first",
+            "Genuinely helping customer solve a problem they have",
+            "Using a script provided by company",
+            "Making it sound like they need it"
+          ],
+          "correct": "b",
+          "explanation": "Ethical = genuinely helpful and matches their stated need. Manipulative = pushing what you want to sell regardless of their needs.",
+          "whyWrong": {
+            "a": "Authorization doesn't make something ethical",
+            "c": "Scripts can be manipulative or ethical depending on content",
+            "d": "Creating artificial need is manipulation"
+          },
+          "tip": "If it genuinely helps them, it's ethical. If it just helps your numbers, it's not."
+        },
+        {
+          "question": "Customer says: 'Let me think about it.' What's the BEST response?",
+          "options": [
+            "But this offer expires today!",
+            "Are you sure? It's really a great deal",
+            "Of course, take your time. You can add it anytime through My Sky or by calling us",
+            "What's holding you back?"
+          ],
+          "correct": "c",
+          "explanation": "Perfect: respects their decision, removes pressure, provides path forward if they decide later. Professional and respectful.",
+          "whyWrong": {
+            "a": "False urgency is manipulative",
+            "b": "Questioning their judgment after they asked for time",
+            "d": "Feels like pressure to justify their hesitation"
+          },
+          "tip": "Respect 'let me think about it' - it's a soft no that should be accepted gracefully."
+        }
+      ],
+      "simulation": {
+        "steps": [
+          {
+            "id": 0,
+            "customer": "I'm having issues with weak Wi-Fi in some rooms of my house.",
+            "options": [
+              {
+                "text": "Based on that issue, our Sky Booster might help. It creates a mesh network for whole-home coverage. Would you like to hear more?",
+                "correct": true,
+                "points": 10,
+                "feedback": "Good: Matching need to solution, asking permission.",
+                "next": 1
+              },
+              {
+                "text": "Would you like to upgrade to our premium package?",
+                "correct": false,
+                "points": 0,
+                "feedback": "Irrelevant offer - doesn't address their specific issue.",
+                "next": 1
+              }
+            ]
+          },
+          {
+            "id": 1,
+            "customer": "Yes, tell me about it. How much does it cost?",
+            "options": [
+              {
+                "text": "It's £7 per month, bringing your total to £42. No minimum term. Would you like me to add it?",
+                "correct": true,
+                "points": 10,
+                "feedback": "Excellent: Transparent pricing and clear choice.",
+                "next": 2
+              },
+              {
+                "text": "It's a great deal! Everyone gets it!",
+                "correct": false,
+                "points": 0,
+                "feedback": "Answer the pricing question directly, don't avoid it.",
+                "next": 2
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "customer": "Let me think about it.",
+            "options": [
+              {
+                "text": "Of course, no pressure. You can add it anytime. Is there anything else I can help with?",
+                "correct": true,
+                "points": 10,
+                "feedback": "Perfect: Graceful acceptance of their decision.",
+                "next": 3
+              },
+              {
+                "text": "Are you sure? It will really help!",
+                "correct": false,
+                "points": 0,
+                "feedback": "Respect their 'no' without pushing.",
+                "next": 3
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "customer": "No, that's all. Thank you."
+          }
+        ]
+      }
+    },
+    "adhd": {
+      "title": "ADHD-Optimized Workflow System",
+      "content": "<h2>ADHD Workflow & Organization</h2><h3>CORE PRINCIPLES</h3><p>One place for each thing | Visual > text | Minimal clicks | Checklists > memory</p><h3>YOUR TOOLS</h3><p>Teams (hub) | OneNote (external brain) | To-Do (tasks) | Timers (time awareness)</p><h3>COMMON PITFALLS</h3><p>✗ I'll remember (Write it!) ✗ Deep-dive research (10-min rule) ✗ Perfect notes (Good enough)</p>",
+      "flashcards": [
+        {
+          "question": "Core ADHD principle?",
+          "answer": "One place for each thing - no hunting",
+          "explanation": "Reduces cognitive load.",
+          "hack": "Everything has a home"
+        },
+        {
+          "question": "External brain tool?",
+          "answer": "OneNote - your second brain",
+          "explanation": "Don't trust memory, trust system.",
+          "hack": "Brain on paper"
+        },
+        {
+          "question": "Time management key?",
+          "answer": "Timers everywhere - combat time blindness",
+          "explanation": "ADHD brains don't track time well.",
+          "hack": "Timer = lifeline"
+        },
+        {
+          "question": "Biggest mistake?",
+          "answer": "Thinking 'I'll remember that'",
+          "explanation": "You won't - write immediately.",
+          "hack": "Write or lose"
+        },
+        {
+          "question": "Post-call action?",
+          "answer": "3-minute max notes, then next call",
+          "explanation": "Don't get stuck perfecting.",
+          "hack": "Done > Perfect"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "What's the #1 principle for ADHD-friendly workflow?",
+          "options": [
+            "Do everything as fast as possible",
+            "One place for each thing - no hunting for information",
+            "Memorize all procedures",
+            "Multitask to save time"
+          ],
+          "correct": "b",
+          "explanation": "ADHD brains struggle with executive function. Having ONE designated place for each type of information reduces cognitive load and decision fatigue.",
+          "whyWrong": {
+            "a": "Speed without system creates chaos",
+            "c": "ADHD makes memorization unreliable - use external systems",
+            "d": "ADHD brains are terrible at multitasking - single-focus is key"
+          },
+          "tip": "Searching wastes mental energy. Knowing exactly where things are saves it."
+        },
+        {
+          "question": "Why use OneNote as your 'external brain'?",
+          "options": [
+            "It's company policy",
+            "ADHD brains can't reliably remember - externalize to trusted system",
+            "It makes you look organized to supervisors",
+            "It's faster than writing on paper"
+          ],
+          "correct": "b",
+          "explanation": "ADHD working memory is limited. External brain means you trust the system to remember, freeing your brain to focus on the current task.",
+          "whyWrong": {
+            "a": "Policy isn't the reason - it's cognitive support",
+            "c": "It's for YOUR functionality, not appearances",
+            "d": "Speed isn't the main benefit - reliable storage is"
+          },
+          "tip": "If it's not written down, it doesn't exist (for ADHD brains)."
+        },
+        {
+          "question": "What's the '10-minute rule' for ADHD workflow?",
+          "options": [
+            "Take breaks every 10 minutes",
+            "Complete all tasks in 10 minutes",
+            "If stuck on troubleshooting for 10+ minutes, escalate",
+            "Spend 10 minutes on notes per call"
+          ],
+          "correct": "c",
+          "explanation": "ADHD hyperfocus can trap you. 10-minute rule: if you haven't solved it, escalate. Prevents deep-diving when you should move on.",
+          "whyWrong": {
+            "a": "Breaks are important but not this frequent",
+            "b": "Unrealistic and would create pressure",
+            "d": "Notes should be 2-3 minutes max, not 10"
+          },
+          "tip": "Set timer when troubleshooting starts. Ring = escalate or move on."
+        },
+        {
+          "question": "Why are timers critical for ADHD agents?",
+          "options": [
+            "To pressure yourself to work faster",
+            "Combat time blindness - ADHD brains don't track time well",
+            "Company requirement for call length",
+            "To annoy you into finishing tasks"
+          ],
+          "correct": "b",
+          "explanation": "Time blindness is a core ADHD symptom. External timers provide the time awareness your brain doesn't naturally have.",
+          "whyWrong": {
+            "a": "Not about pressure - about awareness",
+            "c": "Not just policy - genuine cognitive support tool",
+            "d": "Timers are helpful reminders, not punishment"
+          },
+          "tip": "Call timer, post-call timer, break timer - make time visible."
+        },
+        {
+          "question": "What's the correct Teams status during calls for ADHD workflow?",
+          "options": [
+            "Available",
+            "Busy/In a call",
+            "Away",
+            "Do Not Disturb"
+          ],
+          "correct": "b",
+          "explanation": "Busy status prevents interruptions during calls. ADHD brains struggle with task-switching - minimize interruptions.",
+          "whyWrong": {
+            "a": "Available invites interruptions",
+            "c": "Away suggests you're not working",
+            "d": "DND is too extreme for normal call handling"
+          },
+          "tip": "Manage interruptions proactively - ADHD brains need single-focus time."
+        },
+        {
+          "question": "How should you structure your OneNote for ADHD efficiency?",
+          "options": [
+            "One giant notebook with everything mixed together",
+            "3-level maximum: Notebook → Sections → Pages",
+            "10+ sections for every possible topic",
+            "Keep it all in your head and only use OneNote occasionally"
+          ],
+          "correct": "b",
+          "explanation": "ADHD brains get overwhelmed by complexity. 3 levels max: simple structure you can navigate without thinking.",
+          "whyWrong": {
+            "a": "Chaos - impossible to find anything",
+            "c": "Too complex - decision fatigue every time you need something",
+            "d": "Defeats the purpose of external brain system"
+          },
+          "tip": "Simple structure = less thinking = more doing."
+        },
+        {
+          "question": "What's the biggest mistake ADHD agents make?",
+          "options": [
+            "Writing too many notes",
+            "Thinking 'I'll remember that' instead of writing it down",
+            "Using too many timers",
+            "Asking too many questions"
+          ],
+          "correct": "b",
+          "explanation": "'I'll remember' is the ADHD brain's favorite lie. If it's not written immediately, it's gone. Trust system, not memory.",
+          "whyWrong": {
+            "a": "Too many notes is rare - usually the opposite problem",
+            "c": "Can't have too many timers for ADHD time blindness",
+            "d": "Questions are good - better than struggling silently"
+          },
+          "tip": "The act of writing cements it. Trust the system, not your brain."
+        },
+        {
+          "question": "What should post-call notes take for ADHD workflow?",
+          "options": [
+            "15-20 minutes for thoroughness",
+            "2-3 minutes maximum - bullet points, not essays",
+            "As long as needed to perfect them",
+            "No notes needed if you remember the call"
+          ],
+          "correct": "b",
+          "explanation": "ADHD brains get stuck perfecting. Set 3-minute timer. Bullet points are enough. Done > Perfect.",
+          "whyWrong": {
+            "a": "Way too long - creates backlog and stress",
+            "c": "Perfectionism trap - will never finish and get overwhelmed",
+            "d": "You won't remember - write it or lose it"
+          },
+          "tip": "Timer stops you from disappearing into note-taking forever."
+        },
+        {
+          "question": "What's the 'Done > Perfect' principle for ADHD?",
+          "options": [
+            "Do sloppy work to save time",
+            "Good enough is enough - perfectionism prevents completion",
+            "Never check your work",
+            "Speed is more important than quality"
+          ],
+          "correct": "b",
+          "explanation": "ADHD brains can hyperfocus on perfecting one thing while everything else piles up. Good enough gets it done and lets you move forward.",
+          "whyWrong": {
+            "a": "Not about sloppiness - about appropriate standards",
+            "c": "Review is fine - endless revision is the problem",
+            "d": "Not about speed vs quality - about completion vs perfection paralysis"
+          },
+          "tip": "Perfect is the enemy of done. Done moves you forward."
+        },
+        {
+          "question": "How should ADHD agents handle feeling overwhelmed?",
+          "options": [
+            "Push through and work faster",
+            "Stop, breathe, write everything down, pick ONE thing to do next",
+            "Take a sick day",
+            "Keep all tasks in your head to remember them"
+          ],
+          "correct": "b",
+          "explanation": "Overwhelm = too much in working memory. Emergency protocol: Stop → Brain dump to paper → Prioritize → Do ONE thing.",
+          "whyWrong": {
+            "a": "Working faster when overwhelmed creates more chaos",
+            "c": "Extreme response - use coping strategies first",
+            "d": "Keeping it in head is what caused overwhelm"
+          },
+          "tip": "Brain dump = external memory = reduced cognitive load = clarity."
+        }
+      ],
+      "simulation": {
+        "steps": []
+      }
+    },
+    "cheatsheet": {
+      "title": "Master Cheat Sheet",
+      "content": "<h2>Master Quick Reference</h2><h3>UNIVERSAL PRINCIPLES</h3><p>Listen first, solve second | Own the problem | Be specific | Document everything</p><h3>CALL STRUCTURE</h3><p>Greeting → Verify → Understand → Action → Confirm → Close</p><h3>MAGIC PHRASES</h3><p>✓ You're absolutely right ✓ That shouldn't have happened ✓ I'm doing this right now</p><h3>NEVER SAY</h3><p>✗ Calm down ✗ It's policy ✗ There's nothing I can do</p>",
+      "flashcards": [
+        {
+          "question": "Universal call structure?",
+          "answer": "Greeting → Verify → Understand → Action → Confirm → Close",
+          "explanation": "Every call follows this flow.",
+          "hack": "G-V-U-A-C-C"
+        },
+        {
+          "question": "Best ownership phrase?",
+          "answer": "I'm going to fix this right now",
+          "explanation": "Shows action and commitment.",
+          "hack": "Action = Trust"
+        },
+        {
+          "question": "Worst phrase ever?",
+          "answer": "Calm down",
+          "explanation": "Enrages customers.",
+          "hack": "Never command emotions"
+        },
+        {
+          "question": "Documentation requirement?",
+          "answer": "Issue, actions taken, outcome, reference number",
+          "explanation": "Protect yourself and customer.",
+          "hack": "I-A-O-R"
+        },
+        {
+          "question": "When to escalate?",
+          "answer": "Beyond your authority, customer requests, stuck 10+ min",
+          "explanation": "Don't struggle alone.",
+          "hack": "Ask before drown"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "What's the universal call structure that applies to ALL calls?",
+          "options": [
+            "Hello → Goodbye",
+            "Greeting → Verify → Understand → Action → Confirm → Close",
+            "Answer → Transfer → Close",
+            "Listen → Fix → Hang up"
+          ],
+          "correct": "b",
+          "explanation": "G-V-U-A-C-C: Greeting (professional hello) → Verify (account security) → Understand (what they need) → Action (fix it) → Confirm (they're satisfied) → Close (professional goodbye).",
+          "whyWrong": {
+            "a": "Too simple - misses critical steps",
+            "c": "Transfer should be rare, not standard",
+            "d": "Missing verification, confirmation, proper closing"
+          },
+          "tip": "This structure works for easy and difficult calls - it's your anchor."
+        },
+        {
+          "question": "Which phrase builds the MOST trust with customers?",
+          "options": [
+            "I'll try to help",
+            "Let me see what I can do",
+            "I'm going to fix this right now",
+            "Maybe I can help"
+          ],
+          "correct": "c",
+          "explanation": "Definitive action language. 'I'm going to' shows commitment. 'Right now' shows urgency. 'Fix this' shows ownership.",
+          "whyWrong": {
+            "a": "'Try' sounds weak and uncertain",
+            "b": "'See what I can do' hedges and sounds uncommitted",
+            "d": "'Maybe' introduces doubt"
+          },
+          "tip": "Confident, definitive language = customer confidence in you."
+        },
+        {
+          "question": "What color router broadband light means 'engineer needed'?",
+          "options": [
+            "Green solid",
+            "Orange flashing",
+            "Red or Off",
+            "Blue"
+          ],
+          "correct": "c",
+          "explanation": "Red or Off = no signal detected = line fault = engineer required. Green = good, Orange = connecting.",
+          "whyWrong": {
+            "a": "Green solid is the GOOD state",
+            "b": "Orange flashing means trying to connect - give it time",
+            "d": "Routers don't have blue broadband lights"
+          },
+          "tip": "Traffic light logic: Green GO, Orange WAIT, Red STOP (call engineer)."
+        },
+        {
+          "question": "Customer asks to cancel. What's your ONE retention offer?",
+          "options": [
+            "Make 3-4 offers to show options",
+            "Don't offer anything - just process cancellation",
+            "One specific offer matched to their reason, then respect 'no'",
+            "Transfer to retention team"
+          ],
+          "correct": "c",
+          "explanation": "ONE genuine offer based on their stated reason. If they say no, respect it and process. Multiple offers = desperation.",
+          "whyWrong": {
+            "a": "Multiple offers look pushy and desperate",
+            "b": "One genuine attempt is appropriate",
+            "d": "Handle it yourself unless specifically required to transfer"
+          },
+          "tip": "One good offer shows professionalism. Multiple offers show fear."
+        },
+        {
+          "question": "What must EVERY call documentation include?",
+          "options": [
+            "Just the customer's name",
+            "Issue summary, actions taken, outcome, reference number if applicable",
+            "Only if it was escalated",
+            "Whatever you remember later"
+          ],
+          "correct": "b",
+          "explanation": "Complete documentation protects everyone: Issue (what was wrong), Actions (what you did), Outcome (result), Reference (tracking).",
+          "whyWrong": {
+            "a": "Name alone doesn't help future agents",
+            "c": "Every call deserves documentation",
+            "d": "Document immediately - memory fails"
+          },
+          "tip": "Future-you and future-agents need to know what happened."
+        },
+        {
+          "question": "When should you escalate to a supervisor?",
+          "options": [
+            "As soon as any call gets difficult",
+            "Never - handle everything yourself",
+            "When beyond your authority, customer requests, or stuck 10+ minutes",
+            "Only at end of shift"
+          ],
+          "correct": "c",
+          "explanation": "Escalate when: you've hit authority limits, customer specifically asks, or you're stuck and wasting their time. Otherwise, try yourself first.",
+          "whyWrong": {
+            "a": "Too quick - builds no confidence",
+            "b": "Pride causes delays when escalation is appropriate",
+            "d": "Time-based escalation makes no sense"
+          },
+          "tip": "Try first, but know your limits. Asking for help is strength."
+        },
+        {
+          "question": "What's the #1 phrase to NEVER say to any customer?",
+          "options": [
+            "I'm going to help you",
+            "Calm down",
+            "Let me check that",
+            "I understand"
+          ],
+          "correct": "b",
+          "explanation": "'Calm down' invalidates their emotions and typically enrages them further. Never command someone's emotional state.",
+          "whyWrong": {
+            "a": "Helpful and shows commitment",
+            "c": "Professional and appropriate",
+            "d": "Empathetic, though needs to be backed up with action"
+          },
+          "tip": "'Calm down' is like pouring gasoline on fire - never use it."
+        },
+        {
+          "question": "A customer has called 5 times about same issue. What's your FIRST response?",
+          "options": [
+            "Ask them to explain the issue again",
+            "'That's completely unacceptable - you should not have had to call even twice. I'm resolving this now.'",
+            "Check if previous agents documented properly",
+            "Apologize briefly and move to solution"
+          ],
+          "correct": "b",
+          "explanation": "Strong, empathetic acknowledgment of the failure. Shows you understand the frustration and you're taking definitive ownership NOW.",
+          "whyWrong": {
+            "a": "Making them repeat increases frustration",
+            "c": "Do this, but not first - acknowledge their experience first",
+            "d": "Brief apology downplays their suffering"
+          },
+          "tip": "Repeat callers need extra empathy and confident resolution."
+        },
+        {
+          "question": "What does 'solve first, sell second' mean?",
+          "options": [
+            "Always upsell after fixing any issue",
+            "Fix their current problem before offering any additional products",
+            "Selling is more important than solving",
+            "Never sell, only solve"
+          ],
+          "correct": "b",
+          "explanation": "Golden rule of ethical selling: Address why they called FIRST. Only after resolution should you mention relevant additional options.",
+          "whyWrong": {
+            "a": "Not always - depends on call context",
+            "c": "Backwards - solving builds trust needed for selling",
+            "d": "Selling is appropriate when done ethically after solving"
+          },
+          "tip": "Earn the right to suggest more by fixing what's broken."
+        },
+        {
+          "question": "What's the key to success in customer support?",
+          "options": [
+            "Knowing all answers immediately",
+            "Never making mistakes",
+            "Being honest, trying hard, and caring about outcomes",
+            "Handling calls as fast as possible"
+          ],
+          "correct": "c",
+          "explanation": "Success = honesty + effort + caring. You won't always have answers or do everything perfectly, but genuine effort and care make the difference.",
+          "whyWrong": {
+            "a": "Impossible - you'll need to look things up",
+            "b": "Mistakes happen - handling them well matters",
+            "d": "Speed without quality creates more problems"
+          },
+          "tip": "Customers forgive not knowing. They don't forgive not caring."
+        }
+      ],
+      "simulation": {
+        "steps": []
+      }
+    }
+  }
+}

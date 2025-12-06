@@ -1,0 +1,907 @@
+## data.json
+{
+  "lessons": {
+    "billing": {
+      "title": "Billing & Pricing Issues",
+      "content": "<h2>Billing & Pricing Issues - Complete Agent Guide</h2><h3>ROOT CAUSE ANALYSIS</h3><p>Why This Happens: System Issues, Sales Tactics, etc.</p><!-- Full content from billing_issues_guide.md as HTML, summarized for brevity -->",
+      "flashcards": [
+        {
+          "question": "What is the root cause of billing issues?",
+          "answer": "System issues, sales tactics, process gaps, poor communication, loyalty penalty, agent errors",
+          "explanation": "These lead to unexpected charges and customer frustration.",
+          "hack": "Remember 'SSPP LA' - System Sales Process Poor Loyalty Agent"
+        },
+        {
+          "question": "What are customers feeling in billing issues?",
+          "answer": "Betrayed, trapped, angry, helpless, disrespected",
+          "explanation": "They feel Sky is unfair with money matters.",
+          "hack": "BTAHD - Betrayed Trapped Angry Helpless Disrespected"
+        },
+        {
+          "question": "First stage in handling billing?",
+          "answer": "Opening: Let them vent, show concern",
+          "explanation": "Acknowledge frustration immediately.",
+          "hack": "Vent and Validate"
+        },
+        {
+          "question": "What to do in investigation stage?",
+          "answer": "Narrate what you see, identify charges",
+          "explanation": "Be transparent about account details.",
+          "hack": "See and Say"
+        },
+        {
+          "question": "Memory shortcut for billing?",
+          "answer": "LISTEN → LOOK → LEARN → FIX → CONFIRM",
+          "explanation": "Step-by-step process.",
+          "hack": "3L F C"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "What is a common root cause of billing issues?",
+          "options": ["System issues", "Customer error", "Weather", "None"],
+          "correct": "a",
+          "explanation": "System issues like auto increases are common.",
+          "whyWrong": {"b": "Not always customer fault", "c": "Irrelevant", "d": "Wrong"},
+          "tip": "Always check promo end dates."
+        },
+        {
+          "question": "What should you NOT say in billing complaints?",
+          "question": "What is a common root cause of billing issues?",
+          "options": ["It's policy", "I'll fix this", "You're right", "Let me check"],
+          "correct": "a",
+          "explanation": "Avoid blaming policy.",
+          "whyWrong": {"b": "Good ownership", "c": "Validation", "d": "Investigation"},
+          "tip": "Take ownership."
+        },
+        {
+          "question": "How many stages in handling process?",
+          "options": ["3", "5", "7", "10"],
+          "correct": "b",
+          "explanation": "5 stages: Opening, Investigation, Explanation, Solution, Prevention.",
+          "whyWrong": {"a": "Too few", "c": "Too many", "d": "Way too many"},
+          "tip": "Follow steps systematically."
+        },
+        {
+          "question": "What to do if customer says 'fraud'?",
+          "options": ["Defend", "Acknowledge feeling", "Hang up", "Transfer"],
+          "correct": "b",
+          "explanation": "Validate and fix.",
+          "whyWrong": {"a": "Defensive bad", "c": "Unprofessional", "d": "Avoid if possible"},
+          "tip": "Empathy first."
+        },
+        {
+          "question": "What is loyalty penalty?",
+          "options": ["New customers pay more", "Existing pay more", "All pay same", "None"],
+          "correct": "b",
+          "explanation": "Existing customers often pay higher rates.",
+          "whyWrong": {"a": "Opposite", "c": "Not true", "d": "Wrong"},
+          "tip": "Offer retention deals."
+        }
+      ],
+      "scripts": [
+        "Script 1: Greeting and verification...",
+        "Script 2: For promo expiry..."
+      ],
+      "simulation": {
+        "steps": [
+          {
+            "id": 0,
+            "customer": "Hello, there's an unexpected charge on my bill!",
+            "options": [
+              {
+                "text": "I can absolutely see why you're upset. Let me investigate.",
+                "correct": true,
+                "points": 10,
+                "feedback": "Good: Showing concern and taking ownership.",
+                "next": 1
+              },
+              {
+                "text": "That's standard policy.",
+                "correct": false,
+                "points": 0,
+                "feedback": "Avoid excuses; acknowledge the issue.",
+                "next": 1
+              },
+              {
+                "text": "Let me transfer you.",
+                "correct": false,
+                "points": 5,
+                "feedback": "Try to handle it yourself first.",
+                "next": 1
+              }
+            ]
+          },
+          {
+            "id": 1,
+            "customer": "Why did my bill increase from £30 to £45?",
+            "options": [
+              {
+                "text": "Your promo ended; I apologize for lack of notice. Let me adjust.",
+                "correct": true,
+                "points": 10,
+                "feedback": "Excellent: Explain, apologize, fix.",
+                "next": 2
+              },
+              {
+                "text": "You should have read the terms.",
+                "correct": false,
+                "points": 0,
+                "feedback": "Never blame the customer.",
+                "next": 2
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "customer": "Thank you for fixing it."
+          }
+        ]
+      }
+    },
+    "contract": {
+      "title": "Contract & Cancellation Issues",
+      "content": "<h2>Contract & Cancellation Issues - Complete Agent Guide</h2><h3>ROOT CAUSE ANALYSIS</h3><p>Why This Happens: Sales Pressure, Confusing Process, etc.</p><!-- Full from contract_cancellation_guide.md -->",
+      "flashcards": [
+        {
+          "question": "Why contract issues happen?",
+          "answer": "Sales pressure, confusing process, system design",
+          "explanation": "Designed to make cancellation hard.",
+          "hack": "SCS - Sales Confusing System"
+        },
+        {
+          "question": "Customer psychology in contracts?",
+          "answer": "Trapped, manipulated, angry, powerless, violated",
+          "explanation": "Feel lack of autonomy.",
+          "hack": "TMAPV"
+        },
+        {
+          "question": "First stage in handling?",
+          "answer": "Opening: Intent recognition",
+          "explanation": "Ask directly what they want.",
+          "hack": "Ask and Acknowledge"
+        },
+        {
+          "question": "Memory shortcut?",
+          "answer": "ASK → CHECK → OFFER → PROCESS → CONFIRM",
+          "explanation": "Handling flow.",
+          "hack": "ACOPC"
+        },
+        {
+          "question": "What to avoid in retention?",
+          "answer": "Hard sell, multiple offers, guilt trips",
+          "explanation": "Be graceful.",
+          "hack": "One Offer Only"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "What is auto-renewal issue?",
+          "options": ["Manual renewal", "Automatic without notice", "Free", "None"],
+          "correct": "b",
+          "explanation": "Contracts renew without clear notification.",
+          "whyWrong": {"a": "Opposite", "c": "Not", "d": "Wrong"},
+          "tip": "Provide clarity."
+        },
+        {
+          "question": "How many retention offers?",
+          "options": ["Many", "One", "None", "Unlimited"],
+          "correct": "b",
+          "explanation": "One genuine offer.",
+          "whyWrong": {"a": "Desperation", "c": "Miss opportunity", "d": "Too many"},
+          "tip": "Accept no gracefully."
+        },
+        {
+          "question": "What if in contract?",
+          "options": "No fee", "Early termination fee", "Free cancel", "Ignore"],
+          "correct": "b",
+          "explanation": "Calculate fees.",
+          "whyWrong": {"a": "Wrong", "c": "Not always", "d": "Unprofessional"},
+          "tip": "Be transparent."
+        },
+        {
+          "question": "Objection: Too expensive?",
+          "options": ["Ignore", "Offer specific package", "Argue", "Transfer"],
+          "correct": "b",
+          "explanation": "Offer budget-friendly option.",
+          "whyWrong": {"a": "Bad", "c": "Defensive", "d": "Avoid"},
+          "tip": "Understand budget."
+        },
+        {
+          "question": "Memory shortcut for success?",
+          "answer": "ASK → CHECK → OFFER → PROCESS → CONFIRM",
+          "options": ["Yes", "No", "Maybe", "Always"],
+          "correct": "a",
+          "explanation": "Key flow.",
+          "whyWrong": {"b": "Wrong", "c": "Not", "d": "Too much"},
+          "tip": "Follow steps."
+        }
+      ],
+      "scripts": [
+        "Script: Thank you for calling Sky...",
+        "If out of contract..."
+      ],
+      "simulation": {
+        "steps": [
+          {
+            "id": 0,
+            "customer": "I want to cancel my contract!",
+            "options": [
+              {
+                "text": "Okay, which services to cancel?",
+                "correct": true,
+                "points": 10,
+                "feedback": "Good: Clarify scope.",
+                "next": 1
+              },
+              {
+                "text": "Why do you want to cancel?",
+                "correct": true,
+                "points": 5,
+                "feedback": "Okay, but ask after clarifying services.",
+                "next": 1
+              },
+              {
+                "text": "You can't cancel.",
+                "correct": false,
+                "points": 0,
+                "feedback": "Always acknowledge right to cancel.",
+                "next": 1
+              }
+            ]
+          },
+          {
+            "id": 1,
+            "customer": "All services, and I'm in contract.",
+            "options": [
+              {
+                "text": "There will be a fee of £X. Let me check if we can resolve the issue.",
+                "correct": true,
+                "points": 10,
+                "feedback": "Transparent about fees, offer retention.",
+                "next": 2
+              },
+              {
+                "text": "Let me process cancellation.",
+                "correct": true,
+                "points": 5,
+                "feedback": "Good, but try one retention.",
+                "next": 3
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "customer": "No, just cancel.",
+            "options": [
+              {
+                "text": "Understood, processing now.",
+                "correct": true,
+                "points": 10,
+                "feedback": "Accept gracefully.",
+                "next": 3
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "customer": "Thank you."
+          }
+        ]
+      }
+    },
+    "broadband": {
+      "title": "Broadband Technical Issues",
+      "content": "<h2>Broadband Technical Issues - Complete Agent Guide</h2><h3>ROOT CAUSE ANALYSIS</h3><p>Why This Happens: Infrastructure, Equipment, etc.</p><!-- Full from broadband_technical_guide.md -->",
+      "flashcards": [
+        {
+          "question": "Broadband types?",
+          "answer": "ADSL, FTTC, FTTP",
+          "explanation": "Different speeds and reliability.",
+          "hack": "A F C P - ADSL FTTC FTTP"
+        },
+        {
+          "question": "Customer feelings?",
+          "answer": "Frustrated, powerless, angry, anxious, abandoned",
+          "explanation": "Impact on daily life.",
+          "hack": "FPAAA"
+        },
+        {
+          "question": "First stage?",
+          "answer": "Triage: Identify problem",
+          "explanation": "Check outages first.",
+          "hack": "Outage Check"
+        },
+        {
+          "question": "Troubleshooting for no connection?",
+          "answer": "Check setup, restart, dashboard, line test",
+          "explanation": "Methodical steps.",
+          "hack": "CRDL - Check Restart Dashboard Line"
+        },
+        {
+          "question": "Memory shortcut?",
+          "answer": "LIGHTS → TEST → FIX → BOOK → CONFIRM",
+          "explanation": "Flow for issues.",
+          "hack": "L T F B C"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "What is FTTP?",
+          "options": ["Copper", "Fiber to cabinet", "Full fiber", "Wireless"],
+          "correct": "c",
+          "explanation": "Fiber direct to premises.",
+          "whyWrong": {"a": "Old", "b": "Partial fiber", "d": "Not"},
+          "tip": "Most reliable."
+        },
+        {
+          "question": "Green light on router means?",
+          "options": ["Fault", "Connected", "Connecting", "Off"],
+          "correct": "b",
+          "explanation": "Good connection.",
+          "whyWrong": {"a": "Red", "c": "Orange", "d": "Off"},
+          "tip": "Check lights first."
+        },
+        {
+          "question": "When to book engineer?",
+          "options": ["Always", "After troubleshooting", "Never", "Random"],
+          "correct": "b",
+          "explanation": "If line fault.",
+          "whyWrong": {"a": "Waste", "c": "Bad", "d": "Wrong"},
+          "tip": "Systematic diagnosis."
+        },
+        {
+          "question": "Objection: Need fixed today?",
+          "options": ["Can't", "Check earliest appointment", "Ignore", "Blame"],
+          "correct": "b",
+          "explanation": "Offer temporary solutions.",
+          "whyWrong": {"a": "Defeatist", "c": "Bad", "d": "Worse"},
+          "tip": "Urgency empathy."
+        },
+        {
+          "question": "Common fix for slow speeds?",
+          "options": ["Restart", "All", "Wired test", "Optimization"],
+          "correct": "b",
+          "explanation": "Multiple steps.",
+          "whyWrong": {"a": "Partial", "c": "Partial", "d": "Partial"},
+          "tip": "Test wired first."
+        }
+      ],
+      "scripts": [
+        "Script: Thank you for calling... broadband issues?",
+        "If outage: I can see..."
+      ],
+      "simulation": {
+        "steps": [
+          {
+            "id": 0,
+            "customer": "My internet is down!",
+            "options": [
+              {
+                "text": "Let me check for outages in your area.",
+                "correct": true,
+                "points": 10,
+                "feedback": "Good: Triage first.",
+                "next": 1
+              },
+              {
+                "text": "Restart your router.",
+                "correct": true,
+                "points": 5,
+                "feedback": "Okay, but check outages first.",
+                "next": 2
+              },
+              {
+                "text": "It's probably your fault.",
+                "correct": false,
+                "points": 0,
+                "feedback": "Never blame customer initially.",
+                "next": 1
+              }
+            ]
+          },
+          {
+            "id": 1,
+            "customer": "No outage, what now?",
+            "options": [
+              {
+                "text": "Let's restart the router: unplug for 30s.",
+                "correct": true,
+                "points": 10,
+                "feedback": "Basic troubleshooting.",
+                "next": 2
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "customer": "Still not working.",
+            "options": [
+              {
+                "text": "Run line test from my end.",
+                "correct": true,
+                "points": 10,
+                "feedback": "Next step.",
+                "next": 3
+              },
+              {
+                "text": "Book engineer.",
+                "correct": true,
+                "points": 5,
+                "feedback": "Good, but test first.",
+                "next": 3
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "customer": "Okay, thanks."
+          }
+        ]
+      }
+    },
+    "angry": {
+      "title": "Angry Customer Handling",
+      "content": "<h2>Handling Angry & Difficult Customers - Complete Guide</h2><h3>UNDERSTANDING ANGRY CUSTOMERS</h3><p>Why They're Angry: Repeated failures, Money, etc.</p><!-- Full from angry_customer_handling.md, partial already in HTML -->",
+      "flashcards": [
+        {
+          "question": "Why angry?",
+          "answer": "Repeated failures, money, disrespect, powerlessness, life impact",
+          "explanation": "Underlying emotions.",
+          "hack": "RMDPL"
+        },
+        {
+          "question": "Anger means?",
+          "answer": "Fear, hurt, exhaustion, desperation",
+          "explanation": "Covering deeper feelings.",
+          "hack": "FHED"
+        },
+        {
+          "question": "Stage 1: Explosion?",
+          "answer": "Venting, yelling",
+          "explanation": "Need to be heard.",
+          "hack": "Listen 60s"
+        },
+        {
+          "question": "Handling process?",
+          "answer": "Absorb & Validate, Acknowledge, etc.",
+          "explanation": "5 stages.",
+          "hack": "A A D R"
+        },
+        {
+          "question": "Memory shortcut?",
+          "answer": "LISTEN → VALIDATE → PLAN → ACT → CONFIRM",
+          "explanation": "De-escalation flow.",
+          "hack": "L V P A C"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "What anger covers?",
+          "options": ["Joy", "Fear/hurt", "Boredom", "None"],
+          "correct": "b",
+          "explanation": "Underlying emotions.",
+          "whyWrong": {"a": "Opposite", "c": "Not", "d": "Wrong"},
+          "tip": "Empathize with root."
+        },
+        {
+          "question": "First 60 seconds?",
+          "options": ["Interrupt", "Let vent", "Defend", "Transfer"],
+          "correct": "b",
+          "explanation": "Allow venting.",
+          "whyWrong": {"a": "Worse", "c": "Defensive", "d": "Avoid"},
+          "tip": "Verbal nods."
+        },
+        {
+          "question": "Magic phrase?",
+          "options": ["Calm down", "You're right", "Policy", "Nothing"],
+          "correct": "b",
+          "explanation": "Validates.",
+          "whyWrong": {"a": "Worst", "c": "Bad", "d": "Wrong"},
+          "tip": "Acknowledge specific."
+        },
+        {
+          "question": "If abusive?",
+          "options": ["Yell back", "Ask to stop", "Hang up", "Ignore"],
+          "correct": "b",
+          "explanation": "Set boundaries.",
+          "whyWrong": {"a": "Escalate", "c": "Unprofessional", "d": "Bad"},
+          "tip": "Respectful conversation."
+        },
+        {
+          "question": "Self-care after call?",
+          "options": ["Ruminate", "Shake off", "Ignore", "Complain"],
+          "correct": "b",
+          "explanation": "Physical reset.",
+          "whyWrong": {"a": "Bad", "c": "Worse", "d": "Negative"},
+          "tip": "Positive self-talk."
+        }
+      ],
+      "scripts": [
+        "Script: I can hear how upset...",
+        "Multiple failed: You're right..."
+      ],
+      "simulation": {
+        "steps": [
+          {
+            "id": 0,
+            "customer": "This is the third time my internet is down this week! Your company is terrible!",
+            "options": [
+              {
+                "text": "Calm down, sir.",
+                "correct": false,
+                "points": 0,
+                "feedback": "Never tell a customer to calm down; it escalates the situation.",
+                "next": 1
+              },
+              {
+                "text": "I can hear how upset you are, and I want to help. Can you tell me what's been happening?",
+                "correct": true,
+                "points": 10,
+                "feedback": "Good: Validating feelings and inviting them to vent.",
+                "next": 1
+              },
+              {
+                "text": "It's probably your router.",
+                "correct": false,
+                "points": 0,
+                "feedback": "Don't blame the customer without investigating.",
+                "next": 1
+              }
+            ]
+          },
+          {
+            "id": 1,
+            "customer": "I've called five times, and nothing is fixed! What are you going to do about it?",
+            "options": [
+              {
+                "text": "You're absolutely right - you should not have had to call five times. That's unacceptable. Let me look at your account right now.",
+                "correct": true,
+                "points": 10,
+                "feedback": "Excellent acknowledgment of failure.",
+                "next": 2
+              },
+              {
+                "text": "Our policy is to try basic troubleshooting first.",
+                "correct": false,
+                "points": 0,
+                "feedback": "Avoid policy excuses; take ownership.",
+                "next": 2
+              },
+              {
+                "text": "Let me transfer you to technical support.",
+                "correct": false,
+                "points": 5,
+                "feedback": "Better to handle if possible; avoid passing the buck.",
+                "next": 2
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "customer": "Fix it now or I'm canceling!",
+            "options": [
+              {
+                "text": "I understand. Here's what I'm going to do: 1. Run a line test. 2. If needed, book an engineer. 3. Apply credit for downtime.",
+                "correct": true,
+                "points": 10,
+                "feedback": "Good: Clear plan and action.",
+                "next": 3
+              },
+              {
+                "text": "You can't cancel without fees.",
+                "correct": false,
+                "points": 0,
+                "feedback": "Threatening; focus on resolution.",
+                "next": 3
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "customer": "Okay, that sounds better. Proceed."
+          }
+        ]
+      }
+    },
+    "upselling": {
+      "title": "Ethical Upselling",
+      "content": "<h2>Ethical Upselling & Cross-Selling - Complete Guide</h2><h3>THE GOLDEN RULE</h3><p>Solve first, sell second.</p><!-- Full from upselling_guide.md -->",
+      "flashcards": [
+        {
+          "question": "Golden rule?",
+          "answer": "Solve first, sell second",
+          "explanation": "Fix problems before offering.",
+          "hack": "Solve Sell"
+        },
+        {
+          "question": "When to sell?",
+          "answer": "When it helps, after fix",
+          "explanation": "Relevant to needs.",
+          "hack": "Need Solution"
+        },
+        {
+          "question": "Formula?",
+          "answer": "NEED → SOLUTION → BENEFIT → PRICE → CHOICE",
+          "explanation": "Structured offer.",
+          "hack": "NSBPC"
+        },
+        {
+          "question": "Bad times to sell?",
+          "answer": "During complaints, anger",
+          "explanation": "Timing matters.",
+          "hack": "No Complaints"
+        },
+        {
+          "question": "Memory shortcut?",
+          "answer": "ASK → MATCH → PRICE → OFFER → ACCEPT",
+          "explanation": "Ethical flow.",
+          "hack": "A M P O A"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Core principle?",
+          "options": ["Sell always", "Only what helps", "Pressure", "Hide costs"],
+          "correct": "b",
+          "explanation": "Genuine recommendations.",
+          "whyWrong": {"a": "Bad", "c": "Unethical", "d": "Wrong"},
+          "tip": "Diagnose first."
+        },
+        {
+          "question": "When NOT to sell?",
+          "options": ["Happy customer", "During complaint", "Renewal", "Asking options"],
+          "correct": "b",
+          "explanation": "Fix first.",
+          "whyWrong": {"a": "Good time", "c": "Good", "d": "Good"},
+          "tip": "Timing key."
+        },
+        {
+          "question": "Discovery questions for broadband?",
+          "options": ["How many devices?", "All", "What watch?", "Budget?"],
+          "correct": "a",
+          "explanation": "Usage patterns.",
+          "whyWrong": {"b": "Partial", "c": "TV", "d": "General"},
+          "tip": "Listen for clues."
+        },
+        {
+          "question": "Objection: Too expensive?",
+          "options": ["Minimize", "Break down benefits", "Push", "Guilt"],
+          "correct": "b",
+          "explanation": "Show value.",
+          "whyWrong": {"a": "Bad", "c": "Pressure", "d": "Manipulative"},
+          "tip": "Understand budget."
+        },
+        {
+          "question": "What bad agents do?",
+          "options": ["Sell irrelevant", "All", "Pressure", "Hide costs"],
+          "correct": "a",
+          "explanation": "Irrelevant offers.",
+          "whyWrong": {"b": "List", "c": "Partial", "d": "Partial"},
+          "tip": "Be honest."
+        }
+      ],
+      "scripts": [
+        "Script: While I have your account...",
+        "Based on what you've described..."
+      ],
+      "simulation": {
+        "steps": [
+          {
+            "id": 0,
+            "customer": "My Wi-Fi is weak in some rooms.",
+            "options": [
+              {
+                "text": "Based on that, our Sky Booster might help. It creates mesh network.",
+                "correct": true,
+                "points": 10,
+                "feedback": "Good: Matching need to solution.",
+                "next": 1
+              },
+              {
+                "text": "Would you like to upgrade to full package?",
+                "correct": false,
+                "points": 0,
+                "feedback": "Irrelevant; focus on the issue.",
+                "next": 1
+              }
+            ]
+          },
+          {
+            "id": 1,
+            "customer": "How much is it?",
+            "options": [
+              {
+                "text": "It's £X/month, bringing total to £Y. Would you like to add?",
+                "correct": true,
+                "points": 10,
+                "feedback": "Transparent pricing.",
+                "next": 2
+              },
+              {
+                "text": "It's a great deal!",
+                "correct": false,
+                "points": 0,
+                "feedback": "Always state price clearly.",
+                "next": 2
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "customer": "No thanks."
+          }
+        ]
+      }
+    },
+    "adhd": {
+      "title": "ADHD Workflow System",
+      "content": "<h2>ADHD-Optimized Workflow & Organization System</h2><h3>THE CHALLENGE</h3><p>ADHD brains face information overload, etc.</p><!-- Full from adhd_workflow_system.md -->",
+      "flashcards": [
+        {
+          "question": "Core principles?",
+          "answer": "One place, visual, minimal clicks",
+          "explanation": "Simplify for ADHD.",
+          "hack": "OVM - One Visual Minimal"
+        },
+        {
+          "question": "Teams setup?",
+          "answer": "Pinned sections: Scripts, Troubleshooting",
+          "explanation": "Command center.",
+          "hack": "Pinned Priorities"
+        },
+        {
+          "question": "OneNote structure?",
+          "answer": "Sections: Scripts, Troubleshooting, Reference",
+          "explanation": "External memory.",
+          "hack": "3-Level Max"
+        },
+        {
+          "question": "To-Do lists?",
+          "answer": "Urgent, Follow-ups, Learning",
+          "explanation": "Task management.",
+          "hack": "U F L"
+        },
+        {
+          "question": "Pitfall: I'll remember?",
+          "answer": "Write immediately",
+          "explanation": "Don't trust memory.",
+          "hack": "Write Now"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "What is external brain?",
+          "options": ["Memory", "Tools as second brain", "Forget", "None"],
+          "correct": "b",
+          "explanation": "Tools hold info.",
+          "whyWrong": {"a": "Internal", "c": "Bad", "d": "Wrong"},
+          "tip": "Trust system."
+        },
+        {
+          "question": "Teams status for calls?",
+          "options": ["Available", "Busy", "Away", "Meeting"],
+          "correct": "b",
+          "explanation": "During calls.",
+          "whyWrong": {"a": "Between", "c": "Break", "d": "Training"},
+          "tip": "Manage interruptions."
+        },
+        {
+          "question": "OneNote tags?",
+          "options": ["Important, Learned", "All", "Review", "Ask"],
+          "correct": "b",
+          "explanation": "Filtering.",
+          "whyWrong": {"a": "Partial", "c": "Partial", "d": "Partial"},
+          "tip": "Visual aids."
+        },
+        {
+          "question": "Pitfall fix: Deep-dive?",
+          "options": ["Continue", "10-min rule", "Ignore", "Multitask"],
+          "correct": "b",
+          "explanation": "Escalate if stuck.",
+          "whyWrong": {"a": "Hyperfocus", "c": "Bad", "d": "Worse"},
+          "tip": "Timers help."
+        },
+        {
+          "question": "Weekly maintenance?",
+          "options": ["Daily", "Friday 30 min", "Never", "Hourly"],
+          "correct": "b",
+          "explanation": "Review and clean.",
+          "whyWrong": {"a": "Too often", "c": "Chaos", "d": "Overkill"},
+          "tip": "Keep system clean."
+        }
+      ],
+      "scripts": [
+        "No specific scripts, use for organization."
+      ],
+      "simulation": {
+        "steps": []
+      }
+    },
+    "cheatsheet": {
+      "title": "Master Cheat Sheet",
+      "content": "<h2>Master Quick Reference - Sky UK Customer Support</h2><h3>UNIVERSAL CALL PRINCIPLES</h3><p>Golden Rules: Listen first, etc.</p><!-- Full from master_cheat_sheet.md -->",
+      "flashcards": [
+        {
+          "question": "Golden rules?",
+          "answer": "Listen first, own problem, be specific",
+          "explanation": "Core principles.",
+          "hack": "L O B"
+        },
+        {
+          "question": "Call structure?",
+          "answer": "Greeting → Verify → Understand → Action → Confirm → Close",
+          "explanation": "Every call.",
+          "hack": "G V U A C C"
+        },
+        {
+          "question": "Magic phrases?",
+          "answer": "You're right, That shouldn't have happened",
+          "explanation": "Build trust.",
+          "hack": "Validation Phrases"
+        },
+        {
+          "question": "Never say?",
+          "answer": "Calm down, It's policy",
+          "explanation": "Avoid triggering.",
+          "hack": "No Calm Policy"
+        },
+        {
+          "question": "Daily checklist?",
+          "answer": "Start: Check tasks, End: Clear list",
+          "explanation": "Routine.",
+          "hack": "Start End"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Universal call structure?",
+          "options": ["Random", "G V U A C C", "Close first", "None"],
+          "correct": "b",
+          "explanation": "Standard flow.",
+          "whyWrong": {"a": "Chaos", "c": "Wrong", "d": "Bad"},
+          "tip": "Follow always."
+        },
+        {
+          "question": "Billing complaint flow?",
+          "options": ["Frustrating, check, right", "All", "Fix, compensate", "Reference"],
+          "correct": "b",
+          "explanation": "Step by step.",
+          "whyWrong": {"a": "Partial", "c": "Partial", "d": "Partial"},
+          "tip": "Own it."
+        },
+        {
+          "question": "Router lights green?",
+          "options": ["Fault", "Good", "Connecting", "Off"],
+          "correct": "b",
+          "explanation": "Connected.",
+          "whyWrong": {"a": "Red", "c": "Orange", "d": "No"},
+          "tip": "Quick check."
+        },
+        {
+          "question": "Never say?",
+          "options": ["You're right", "Calm down", "I'll fix", "Reference"],
+          "correct": "b",
+          "explanation": "Triggers anger.",
+          "whyWrong": {"a": "Good", "c": "Good", "d": "Good"},
+          "tip": "Avoid dismissive."
+        },
+        {
+          "question": "Documentation must have?",
+          "options": ["Issue summary, actions", "All", "Outcome", "Reference"],
+          "correct": "b",
+          "explanation": "Protect all.",
+          "whyWrong": {"a": "Partial", "c": "Partial", "d": "Partial"},
+          "tip": "Template use."
+        }
+      ],
+      "scripts": [
+        "Opening: Thank you for calling...",
+        "Closing: Is there anything else..."
+      ],
+      "simulation": {
+        "steps": []
+      }
+    }
+  }
+}

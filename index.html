@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Comprehensive Sky UK customer support training platform with interactive lessons, flashcards, quizzes, and call simulations for billing, contracts, broadband, and difficult customer scenarios.">
+    <meta name="keywords" content="Sky UK, customer support, training, call center, billing, contracts, broadband, customer service">
+    <meta name="author" content="Sky UK Training Platform">
+    <meta name="theme-color" content="#0072C6">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://training.sky.co.uk/">
+    <meta property="og:title" content="Sky UK Customer Support Training Platform">
+    <meta property="og:description" content="Interactive training platform for Sky UK customer support agents">
+    <meta property="og:image" content="images/og-image.png">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Sky UK Customer Support Training Platform">
+    <meta name="twitter:description" content="Interactive training platform for Sky UK customer support agents">
+    <meta name="twitter:image" content="images/twitter-image.png">
+    
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="styles/styles.css" as="style">
+    <link rel="preload" href="scripts/script.js" as="script">
+    <link rel="preload" href="data/data.json" as="fetch" crossorigin>
+    
+    <!-- DNS Prefetch for External Resources -->
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    
+    <!-- Icon and Manifest -->
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+    <link rel="manifest" href="manifest.json">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles/styles.css">
+    
+    <!-- Service Worker Registration in Head -->
+    <script>
+        // Register Service Worker early to cache faster
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('service-worker.js')
+                    .then(reg => {
+                        console.log('✓ Service Worker registered');
+                    })
+                    .catch(err => {
+                        console.warn('⚠️ Service Worker registration failed:', err);
+                    });
+            });
+        }
+    </script>
+    
+    <title>Sky UK Customer Support Training Platform 🎓</title>
+</head>
+<body>
+    <!-- Skip to main content link for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header role="banner">
+        <h1>Sky UK Customer Support Training Platform 🎓</h1>
+        <nav role="navigation" aria-label="Main navigation">
+            <ul class="nav-menu">
+                <li><a href="#billing" aria-label="Billing & Pricing Issues training module">Billing & Pricing</a></li>
+                <li><a href="#contract" aria-label="Contract & Cancellation Issues training module">Contract & Cancellation</a></li>
+                <li><a href="#broadband" aria-label="Broadband Technical Issues training module">Broadband Technical</a></li>
+                <li><a href="#angry" aria-label="Handling Angry & Difficult Customers training module">Angry Customer Handling</a></li>
+            </ul>
+        </nav>
+        <div class="progress-tracker" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="Learning progress">
+            <p>Progress: <span id="progress" aria-live="polite">0%</span></p>
+        </div>
+    </header>
+
+    <main id="main-content" role="main">
+        <!-- Billing Section -->
+        <section id="billing" class="section" aria-label="Billing & Pricing Issues">
+            <div class="lesson-card" id="billingContent">
+                <h2>📊 Billing & Pricing Issues</h2>
+                <p class="loading" aria-busy="true">Loading lesson content...</p>
+            </div>
+            <div class="flashcards-section">
+                <h3>🃏 Quick Recap Flashcards - Tap to Flip</h3>
+                <div class="flashcard-grid" id="billingFlashcards" role="region" aria-label="Flashcards for billing topic"></div>
+            </div>
+            <!-- Part 1: Quiz -->
+            <div class="quiz-section" id="billingQuizSection">
+                <h3>✅ Part 1: Test Your Knowledge - Billing Quiz</h3>
+                <button class="view-lesson" data-topic="billing" aria-label="View full billing lesson overview">View Lesson Overview</button>
+                <div id="billingQuiz" role="region" aria-label="Billing quiz"></div>
+            </div>
+            <!-- Part 2: Simulation (Hidden until quiz complete) -->
+            <div class="simulation-section" id="billingSimulationSection" style="display: none;">
+                <h3>🎬 Part 2: Call Simulation - Billing</h3>
+                <div class="quiz-completion-info">
+                    <p id="billingQuizScore"></p>
+                </div>
+                <button class="start-simulation" data-topic="billing" aria-label="Start billing call simulation practice">Start Call Simulation</button>
+                <div id="billingSimulation" class="simulation" role="region" aria-label="Billing call simulation"></div>
+            </div>
+        </section>
+
+        <!-- Contract Section -->
+        <section id="contract" class="section" aria-label="Contract & Cancellation Issues">
+            <div class="lesson-card" id="contractContent">
+                <h2>📋 Contract & Cancellation Issues</h2>
+                <p class="loading" aria-busy="true">Loading lesson content...</p>
+            </div>
+            <div class="flashcards-section">
+                <h3>🃏 Quick Recap Flashcards - Tap to Flip</h3>
+                <div class="flashcard-grid" id="contractFlashcards" role="region" aria-label="Flashcards for contract topic"></div>
+            </div>
+            <!-- Part 1: Quiz -->
+            <div class="quiz-section" id="contractQuizSection">
+                <h3>✅ Part 1: Test Your Knowledge - Contract Quiz</h3>
+                <button class="view-lesson" data-topic="contract" aria-label="View full contract lesson overview">View Lesson Overview</button>
+                <div id="contractQuiz" role="region" aria-label="Contract quiz"></div>
+            </div>
+            <!-- Part 2: Simulation (Hidden until quiz complete) -->
+            <div class="simulation-section" id="contractSimulationSection" style="display: none;">
+                <h3>🎬 Part 2: Call Simulation - Contract</h3>
+                <div class="quiz-completion-info">
+                    <p id="contractQuizScore"></p>
+                </div>
+                <button class="start-simulation" data-topic="contract" aria-label="Start contract call simulation practice">Start Call Simulation</button>
+                <div id="contractSimulation" class="simulation" role="region" aria-label="Contract call simulation"></div>
+            </div>
+        </section>
+
+        <!-- Broadband Section -->
+        <section id="broadband" class="section" aria-label="Broadband Technical Issues">
+            <div class="lesson-card" id="broadbandContent">
+                <h2>🌐 Broadband Technical Issues</h2>
+                <p class="loading" aria-busy="true">Loading lesson content...</p>
+            </div>
+            <div class="flashcards-section">
+                <h3>🃏 Quick Recap Flashcards - Tap to Flip</h3>
+                <div class="flashcard-grid" id="broadbandFlashcards" role="region" aria-label="Flashcards for broadband topic"></div>
+            </div>
+            <!-- Part 1: Quiz -->
+            <div class="quiz-section" id="broadbandQuizSection">
+                <h3>✅ Part 1: Test Your Knowledge - Broadband Technical Quiz</h3>
+                <button class="view-lesson" data-topic="broadband" aria-label="View full broadband lesson overview">View Lesson Overview</button>
+                <div id="broadbandQuiz" role="region" aria-label="Broadband quiz"></div>
+            </div>
+            <!-- Part 2: Simulation (Hidden until quiz complete) -->
+            <div class="simulation-section" id="broadbandSimulationSection" style="display: none;">
+                <h3>🎬 Part 2: Call Simulation - Broadband</h3>
+                <div class="quiz-completion-info">
+                    <p id="broadbandQuizScore"></p>
+                </div>
+                <button class="start-simulation" data-topic="broadband" aria-label="Start broadband call simulation practice">Start Call Simulation</button>
+                <div id="broadbandSimulation" class="simulation" role="region" aria-label="Broadband call simulation"></div>
+            </div>
+        </section>
+
+        <!-- Angry Customers Section -->
+        <section id="angry" class="section" aria-label="Handling Angry & Difficult Customers">
+            <div class="lesson-card" id="angryContent">
+                <h2>😡 Handling Angry & Difficult Customers</h2>
+                <p class="loading" aria-busy="true">Loading lesson content...</p>
+            </div>
+            <div class="flashcards-section">
+                <h3>🃏 Quick Recap Flashcards - Tap to Flip</h3>
+                <div class="flashcard-grid" id="angryFlashcards" role="region" aria-label="Flashcards for angry customer handling topic"></div>
+            </div>
+            <!-- Part 1: Quiz -->
+            <div class="quiz-section" id="angryQuizSection">
+                <h3>✅ Part 1: Test Your Knowledge - Angry Customer Handling Quiz</h3>
+                <button class="view-lesson" data-topic="angry" aria-label="View full angry customer handling lesson overview">View Lesson Overview</button>
+                <div id="angryQuiz" role="region" aria-label="Angry customer handling quiz"></div>
+            </div>
+            <!-- Part 2: Simulation (Hidden until quiz complete) -->
+            <div class="simulation-section" id="angrySimulationSection" style="display: none;">
+                <h3>🎬 Part 2: Call Simulation - Angry Customers</h3>
+                <div class="quiz-completion-info">
+                    <p id="angryQuizScore"></p>
+                </div>
+                <button class="start-simulation" data-topic="angry" aria-label="Start angry customer call simulation practice">Start Call Simulation</button>
+                <div id="angrySimulation" class="simulation" role="region" aria-label="Angry customer call simulation"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal for Full Lesson View -->
+    <div id="lessonModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle">Lesson Overview</h2>
+                <button class="close" aria-label="Close lesson modal">&times;</button>
+            </div>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Error Fallback for JavaScript Disabled -->
+    <noscript>
+        <div class="error-message" role="alert">
+            <h2>JavaScript Required</h2>
+            <p>This training platform requires JavaScript to be enabled. Please enable JavaScript in your browser settings to continue.</p>
+        </div>
+    </noscript>
+
+    <!-- External Scripts with Integrity and Defer Loading -->
+    <script 
+        src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"
+        integrity="sha512-qsDvFvDMvUMPUzyKXuLBKiHJZUYMVBwZ5w2lIFl3XbJN9Hv2wVqKuVHDmVWkWaX/1C+K61qKHzIrGu3bIkh9g=="
+        crossorigin="anonymous"
+        referrerpolicy="no-referrer"
+        defer>
+    </script>
+    <script src="scripts/flashcards.js" defer></script>
+    <script src="scripts/quiz-engine.js" defer></script>
+    <script src="scripts/pdf-generator.js" defer></script>
+    <script src="scripts/call-simulations.js" defer></script>
+    <script src="scripts/script.js" defer></script>
+
+    <!-- Structured Data - Schema.org -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org/",
+        "@type": "EducationalOccupationalCredential",
+        "name": "Sky UK Customer Support Training Platform",
+        "description": "Comprehensive training for Sky UK customer support agents covering billing, contracts, broadband, and difficult customer scenarios",
+        "url": "https://training.sky.co.uk/",
+        "educationalLevel": "Vocational",
+        "competencyRequired": [
+            "Customer service",
+            "Problem solving",
+            "Communication",
+            "Technical knowledge"
+        ],
+        "coursePrerequisites": "Basic customer service knowledge",
+        "inLanguage": "en",
+        "learningResourceType": "Interactive course"
+    }
+    </script>
+</body>
+</html>
